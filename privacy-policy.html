@@ -53,7 +53,8 @@
       <article class="article">
         <p><strong>First effective:</strong> 17 August 2026</p>
         <p><strong>Last Updated:</strong> 28 December 2026</p>
-        <p><strong>Version:</strong> 1.4</p>
+        <p><strong>Version:</strong> 1.5</p>
+        <p><a href="privacy-request.html">Request your data or delete your Holovia account</a></p>
         <p><strong>Data Controller:</strong> Flint Tilley, trading as Voidworks Industries</p>
         <p><strong>Address:</strong> Rozenstraat 2, 7102 CB Winterswijk, the Netherlands</p>
         <p>
@@ -245,6 +246,9 @@
 
         <p>
           Firebase Analytics is optional and is started only after you allow “Help Improve Holovia.”
+          In versions with separate Analytics consent settings, allowing gameplay statistics
+          does not grant consent for advertising storage, advertising user data or personalization
+          in Firebase Analytics. Advertising and attribution providers have their own controls.
           Holovia does not queue analytics events after you refuse or withdraw that choice. Firebase
           Crashlytics is started only after you allow “Share Crash Reports” in the 16+ privacy flow
           and is used to diagnose crashes, startup failures, and stability problems. It is not started
@@ -417,7 +421,15 @@
           shared with the relevant opponent, spectator, and backend systems as required to
           provide the feature.
         </p>
-        <h3>Reporting and moderation</h3>
+        <h3>Reporting, blocking and moderation</h3>
+        <p>
+          In versions with a Block button, using it saves the two public player identifiers and
+          the time of the block privately in Firebase. We use this information to prevent new
+          multiplayer pairings and challenges between the two profiles. The app caches your list
+          on the device to hide names and filter rivals. Your linked Game Center devices share
+          this list. Your export includes blocks you made. It does not identify who blocked you.
+          Hiding a name with the separate report checkbox remains local to the device.
+        </p>
 
         <p>
           If you report someone, we may record both account IDs, the reason, where the report was
@@ -768,7 +780,8 @@
         <ul class="list">
           <li>Local save data remains until overwritten, reset or removed. Personal daily missions keep up to ten recent eligible run summaries. New summaries replace the oldest. Pending chest records support delivery after an interruption. Completion records may remain in your save to prevent duplicate rewards.</li>
           <li>The app normally refreshes its local list of public score targets after six hours and can use it for up to 24 hours for the same eligible profile. An expired copy may remain in local storage until replaced or cleared. Previously downloaded names and scores may therefore take time to disappear from other devices.</li>
-          <li>Player reports are marked to expire after 365 days. Short-term reporting limits use separate records marked to expire after one day. Deletion can occur earlier, and limited records may be kept longer for the reasons below.</li>
+          <li>Player reports are marked to expire after 365 days. Short-term reporting limits use separate records marked to expire after one day. Automatic deletion is asynchronous and may occur after the expiry time. Deletion can occur earlier, and limited records may be kept longer for the reasons below.</li>
+          <li>Server-side blocks remain until you unblock the player or either public profile is deleted. A device cache may remain until it is refreshed or app data is cleared.</li>
           <li>Private inventory snapshots and Game Center links are kept with the relevant online accounts. See section 19 for what happens when a linked device profile is deleted.</li>
           <li>Basic usage statistics use a local queue of at most four sealed submissions. Batches older than the previous UTC day are discarded when the app next processes the queue. If the app stays closed, local data remains until that processing occurs, collection is switched off, or app data is removed. Local choices and the marker used for daily counting remain until changed, replaced or cleared.</li>
           <li>Server-side basic usage receipts contain an expiry time and are keyed by a hash of the random submission identifier and date. They expire three days after the start of the submission's UTC day. Basic usage totals expire 90 days after that day's start. Automatic deletion is asynchronous.</li>
