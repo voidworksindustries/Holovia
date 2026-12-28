@@ -53,7 +53,7 @@
       <article class="article">
         <p><strong>First effective:</strong> 17 August 2026</p>
         <p><strong>Last Updated:</strong> 28 December 2026</p>
-        <p><strong>Version:</strong> 1.6</p>
+        <p><strong>Version:</strong> 1.7</p>
         <p><a href="privacy-request.html">Request your data or delete your Holovia account</a></p>
         <p><strong>Data Controller:</strong> Flint Tilley, trading as Voidworks Industries</p>
         <p><strong>Address:</strong> Rozenstraat 2, 7102 CB Winterswijk, the Netherlands</p>
@@ -65,10 +65,12 @@
 
       <article class="article">
 
-        <h2>What changed in version 1.6</h2>
+        <h2>What changed in version 1.7</h2>
         <p>
-          The upcoming Holovia update turns off ads and real-money purchases for players
-          under 16 on Android and iOS. Sections 9 and 11 explain what changes for you.
+          In the upcoming Android and iOS update, players under 16 keep their game statistics
+          on their device. Holovia sends no gameplay analytics or basic usage totals for them.
+          Ads and real-money purchases are also off for this group. The update removes
+          Tenjin for everyone. Sections 5.1, 9 and 11 explain how older versions differ.
           Updating this notice does not change the app already installed on your device.
         </p>
 
@@ -100,10 +102,10 @@
 
         <p>
           Some features depend on your version of Holovia. In version 2.0.0.1, the menu can show
-          advertising choices for players aged 16 or older before the first run. On returning to
-          the menu after starting your first run, you may see separate choices for analytics and
-          crash reporting, or a basic usage statistics choice if you are under 16. For players aged
-          16 or older, opening Missions may trigger a notification permission request.
+          advertising choices for players aged 16 or older before the first run. If you are 16
+          or older, you may see separate choices for analytics and crash reports when you
+          return to the menu after starting your first run. Opening Missions may also
+          trigger a notification permission request for this age group.
           Sections 3, 5 and 9–10 explain these choices.
         </p>
 
@@ -123,12 +125,12 @@
         <ul class="list">
           <li>Players select “Under 16” or “16 or older.” Under-16 mode keeps online gameplay features unavailable and does not create a Firebase account or start optional Firebase Analytics, Crashlytics, attribution, or push-notification services.</li>
           <li>In the upcoming update, players under 16 can play without ads or real-money purchases. They can still spend coins earned in the game. <a href="#advertising-and-attribution">See how older versions differ</a>.</li>
-          <li>In app versions that include Usage Stats, under-16 players can separately choose whether to send limited, aggregate usage totals to our own statistics service. This choice does not create an account, enable online play, enable Crashlytics, or give permission for advertising. See <a href="#basic-usage-statistics">Basic usage statistics</a>.</li>
+          <li>In the upcoming update, players under 16 keep their personal game statistics on the device. There is no Usage Stats prompt. See <a href="#basic-usage-statistics">Basic usage statistics</a> for older versions.</li>
           <li>In 16+ online mode, a pseudonymous Firebase account and related identifiers may be created to support online features.</li>
           <li>Other players may see your public name, score, rank and last published skin on leaderboards and as a score target during a solo run. They may also see information about a challenge or lobby you join.</li>
           <li>Multiplayer, spectating, challenge, leaderboard, replay, notification, analytics, and diagnostic data may be transmitted to cloud services.</li>
           <li>Progress is mainly saved on your device. If you set up an online profile, we can also receive a private snapshot of your coin balance, owned skins and skin progress. This is not a full online backup.</li>
-          <li>Holovia uses advertising and attribution services, including Unity LevelPlay, Unity Ads, Google AdMob, and Tenjin.</li>
+          <li>Holovia uses Unity LevelPlay, Unity Ads and Google AdMob for advertising. Some older versions also use Tenjin for attribution.</li>
           <li>Voidworks Industries does not directly receive or store full payment-card information.</li>
           <li>Voidworks Industries does not sell personal data for money.</li>
         </ul>
@@ -209,7 +211,7 @@
           <li>A locally generated player UUID</li>
           <li>Firebase Authentication user IDs for device accounts and, where applicable, Game Center verification</li>
           <li>Firebase Cloud Messaging registration tokens, only when notifications are enabled</li>
-          <li>Tenjin installation identifiers</li>
+          <li>Tenjin installation identifiers in older versions only</li>
           <li>Advertising identifiers, such as Android Advertising ID or Apple IDFA, when available and permitted</li>
           <li>Other platform or device identifiers, such as an app-set or vendor identifier</li>
           <li>IP address and an approximate country or region inferred from technical information</li>
@@ -263,8 +265,9 @@
         <h2 id="basic-usage-statistics">5.1 Basic Usage Statistics</h2>
 
         <p>
-          In app versions that include Usage Stats, Holovia can send limited first-party usage
-          totals to Voidworks Industries to understand how the game is used and improve its
+          In the upcoming update, only players aged 16 or older who enable Help Improve
+          Holovia can send basic usage statistics. Voidworks Industries uses these totals
+          to understand how the game is used and improve its
           gameplay, tutorials, navigation and technical performance. The totals cover modes,
           sessions, round starts and outcomes, broad duration, score and frame-rate ranges,
           tutorial events, gameplay actions, death categories and opened features. Activity
@@ -272,16 +275,16 @@
         </p>
         <p>
           Each submission contains a protocol version, a UTC date, the selected broad age group
-          (under 16 or 16 and older), a random submission identifier and fixed counters. New
+          (16 or older in the upcoming update), a random submission identifier and fixed counters. New
           submissions receive new identifiers; an identifier is reused only when retrying the
           same submission to avoid counting it twice. These submissions contain no player name,
           account identifier, advertising identifier, date of birth, precise location or permanent
-          installation identifier. They are added to daily totals and are not joined to player
+          installation identifier. Accepted submissions are added to daily totals and are not linked to player
           profiles, used to build individual play histories, or used for advertising, attribution
           or messages encouraging an individual player to return.
         </p>
         <p>
-          Google Cloud receives submissions and adds them to daily totals in Cloud Firestore.
+          Google Cloud receives requests and adds accepted counters to daily totals in Cloud Firestore.
           Delivery involves technical information such as IP addresses and HTTP headers. To limit
           abuse, our service may briefly keep a code derived from an IP address in memory to
           count requests. We do not add that address or code to daily
@@ -290,17 +293,19 @@
           as described in section 8.
         </p>
         <p>
-          For under-16 players, the separate Usage Stats screen offers No and Yes before these
-          counters are collected. That choice does not enable advertising, detailed analytics,
-          Crashlytics, or online gameplay and is not verified parental consent. The counters are
-          aggregate daily totals and are not a crash-reporting or player-profile system. For players aged 16 and older,
-          the existing Help Improve Holovia choice controls both detailed analytics and basic
-          usage statistics; there is no additional Usage Stats prompt.
+          If you select Under 16 in the upcoming update, the game stops measuring usage,
+          discards unsent counters and keeps your personal game statistics on your device.
+          An earlier Yes does not override this setting. Older versions can still show Usage
+          Stats and attempt to send counters if you enabled them. Our server rejects submissions
+          labelled under 16 before adding counters or creating a receipt. Processing the request
+          still involves technical data such as an IP address. Existing totals expire as described
+          in section 16.
         </p>
         <p>
-          You can switch future collection off in Settings → Privacy &amp; Data. Under-16 players
-          use Usage Stats. Players aged 16 and older use Privacy Choices → Help Improve Holovia.
-          Switching it off clears unsent counters and stops future collection through this route.
+          If you are 16 or older, Help Improve Holovia controls both gameplay analytics and
+          basic usage statistics. You can turn it off in Settings → Privacy &amp; Data → Privacy Choices.
+          In older versions with a separate Usage Stats switch, select No there to stop those requests.
+          Turning off the relevant setting clears unsent counters and stops future collection through this route.
           Previously received totals cannot be linked to a player to remove that player's
           contribution separately. This does not limit rights concerning other information that
           we can identify as relating to you. Parents can contact us using section 22.
@@ -498,7 +503,7 @@
           <li>Unity LevelPlay mediation, including ironSource advertising services</li>
           <li>Unity Ads</li>
           <li>Google AdMob</li>
-          <li>Tenjin mobile attribution</li>
+          <li>Tenjin mobile attribution (older versions only)</li>
         </ul>
 
         <p>
@@ -539,8 +544,8 @@
           <strong>In the upcoming update</strong>, choosing “Under 16” turns off all ads,
           including videos for revives and daily missions. Holovia does not start ad services
           or preload ads in this mode. Direct Google AdMob videos for this group are disabled.
-          We do not request Apple tracking permission or start Tenjin in this mode.
-          Choosing to share Usage Stats does not turn on ads or purchases.
+          We do not request Apple tracking permission in this mode. There is no separate
+          Usage Stats choice for players under 16 in this update.
         </p>
 
         <p>
@@ -555,18 +560,18 @@
           On those older versions, LevelPlay, Unity Ads, Google Mobile Ads components and their
           hosting providers may process an IP address, approximate region, device and app
           details, ad availability, impressions, completion events and fraud-prevention
-          signals to deliver and secure the service. Usage Stats is a separate choice.
+          signals to deliver and secure the service.
         </p>
 
         <h3>Advertising measurement</h3>
 
         <p>
-          For players aged 16 or older, Holovia connects Tenjin only when advertising measurement
-          is permitted. On iOS this also requires ATT authorization. Tenjin may use an
+          The upcoming update removes Tenjin for all players. Some older versions can connect
+          to Tenjin for players aged 16 or older after advertising privacy checks. Tenjin may use an
           installation identifier, advertising or vendor ID, IP address, app and SDK versions,
           operating system, device model, locale, country and tracking status to measure
-          installs, app opens and campaign performance. We do not start Tenjin for under-16 users
-          or when advertising measurement is refused.
+          installs, app opens and campaign performance. Removing Tenjin does not disable
+          advertising by the other providers described above for eligible players.
         </p>
 
         <p>
@@ -727,11 +732,10 @@
         </p>
 
         <p>
-          For basic usage statistics, truly anonymous totals are not personal data. Related
-          technical personal data requires a legal basis: our interest is limited to understanding
-          and improving the operation of Holovia, subject to applicable law and the rights and
-          interests of players, particularly children. A child's Usage Stats selection does not
-          itself establish a legal basis or replace parental consent where that consent is required.
+          In the upcoming version, basic usage statistics require the 16+ analytics choice.
+          We process technical details needed to reject unsupported submissions and protect
+          the service from abuse for security purposes. Previously aggregated counters remain
+          subject to the retention periods in section 16.
         </p>
 
       </article>
@@ -745,7 +749,7 @@
         <ul class="list">
           <li>Google and Firebase for cloud hosting, authentication, databases, storage, analytics, crash reporting, messaging, functions, advertising, and app-store services</li>
           <li>Unity and supported LevelPlay advertising partners for mediation, advertising, measurement, fraud prevention, and Unity IAP</li>
-          <li>Tenjin and configured marketing partners for mobile attribution and campaign measurement</li>
+          <li>Tenjin and configured marketing partners for mobile attribution and campaign measurement in older versions</li>
           <li>Apple for App Store purchases, Game Center, platform services, and device permissions</li>
           <li>GitHub for website hosting and security</li>
           <li>Other players who see public leaderboard entries, solo score targets, public challenges, multiplayer activity, spectator information or shared replays as described in section 7</li>
@@ -805,7 +809,7 @@
 
         <p>
           Voidworks Industries and its providers may process information outside your country,
-          including in the United States and other countries where Google, Unity, Tenjin, Apple,
+          including in the United States and other countries where Google, Unity, Tenjin (older versions), Apple,
           GitHub, or their subprocessors operate. Data-protection laws in those countries may differ.
         </p>
 
@@ -913,8 +917,8 @@
         <p>
           Players aged 16 and older can reopen Privacy Choices in Settings → Privacy &amp; Data
           to change optional analytics and crash reporting. Help Improve Holovia also controls their
-          basic usage statistics. Under-16 players use Usage Stats in the same menu to change their
-          separate basic-statistics choice. Changes apply to future processing. Where supported, advertising choices
+          basic usage statistics. Older versions may have a separate Usage Stats switch for
+          players under 16. Changes apply to future processing. Where supported, advertising choices
           can be reopened through the UMP privacy controls. You can manage notification permission and
           advertising identifiers in device settings.
           On iOS, tracking permission can be changed in the system's Privacy &amp; Security settings.
@@ -931,15 +935,16 @@
           If you choose “Under 16”, Holovia keeps online gameplay off. You cannot publish a
           score, enter online multiplayer or challenges, spectate or use online replays. The game
           does not create a Firebase account or start optional Firebase Analytics, Crashlytics,
-          Tenjin, push notifications or Apple tracking requests in this mode. Solo goals can use
+          push notifications or Apple tracking requests in this mode. Solo goals can use
           simulated players generated on your device.
         </p>
 
         <p>
-          Under-16 mode can still use the internet. Choosing Yes to
-          <a href="#basic-usage-statistics">Usage Stats</a> allows limited counters to be sent.
-          You can decline and still play. Some older releases can also prepare
-          <a href="#advertising-and-attribution">optional videos</a>. Neither feature unlocks online gameplay.
+          In the upcoming update, your personal game statistics stay on the device in Under 16 mode.
+          Some older versions can still try to send <a href="#basic-usage-statistics">usage counters</a>
+          or prepare <a href="#advertising-and-attribution">optional videos</a>. Our server rejects
+          usage counters marked under 16. You can update the app or turn off Usage Stats in older
+          versions that offer this choice.
         </p>
 
         <p>
