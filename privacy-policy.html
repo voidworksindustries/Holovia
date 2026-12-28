@@ -53,7 +53,7 @@
       <article class="article">
         <p><strong>First effective:</strong> 17 August 2026</p>
         <p><strong>Last Updated:</strong> 28 December 2026</p>
-        <p><strong>Version:</strong> 1.5</p>
+        <p><strong>Version:</strong> 1.6</p>
         <p><a href="privacy-request.html">Request your data or delete your Holovia account</a></p>
         <p><strong>Data Controller:</strong> Flint Tilley, trading as Voidworks Industries</p>
         <p><strong>Address:</strong> Rozenstraat 2, 7102 CB Winterswijk, the Netherlands</p>
@@ -65,12 +65,11 @@
 
       <article class="article">
 
-        <h2>What changed in version 1.4</h2>
+        <h2>What changed in version 1.6</h2>
         <p>
-          We clarified how optional videos work for players under 16 on Android and iOS,
-          including what happens before a video plays. We also explain when scores and skins
-          become public, how solo targets and daily missions work, and what happens to shared
-          Game Center profiles when you delete an account. Some features depend on your app version.
+          The upcoming Holovia update turns off ads and real-money purchases for players
+          under 16 on Android and iOS. Sections 9 and 11 explain what changes for you.
+          Updating this notice does not change the app already installed on your device.
         </p>
 
       </article>
@@ -123,8 +122,8 @@
 
         <ul class="list">
           <li>Players select “Under 16” or “16 or older.” Under-16 mode keeps online gameplay features unavailable and does not create a Firebase account or start optional Firebase Analytics, Crashlytics, attribution, or push-notification services.</li>
-          <li>On supported iOS and Android versions, players under 16 can choose to watch a contextual reward video. We configure this route for children and turn off banners, interstitials and native ads. <a href="#advertising-and-attribution">See how under-16 ads work</a>.</li>
-          <li>In app versions that include Usage Stats, under-16 players can separately choose whether to send limited, aggregate usage totals to our own statistics service. This choice does not create an account, enable online play, enable Crashlytics, or control the separate contextual rewarded-ad route. See <a href="#basic-usage-statistics">Basic usage statistics</a>.</li>
+          <li>In the upcoming update, players under 16 can play without ads or real-money purchases. They can still spend coins earned in the game. <a href="#advertising-and-attribution">See how older versions differ</a>.</li>
+          <li>In app versions that include Usage Stats, under-16 players can separately choose whether to send limited, aggregate usage totals to our own statistics service. This choice does not create an account, enable online play, enable Crashlytics, or give permission for advertising. See <a href="#basic-usage-statistics">Basic usage statistics</a>.</li>
           <li>In 16+ online mode, a pseudonymous Firebase account and related identifiers may be created to support online features.</li>
           <li>Other players may see your public name, score, rank and last published skin on leaderboards and as a score target during a solo run. They may also see information about a challenge or lobby you join.</li>
           <li>Multiplayer, spectating, challenge, leaderboard, replay, notification, analytics, and diagnostic data may be transmitted to cloud services.</li>
@@ -491,9 +490,8 @@
 
         <p>
           The ads you can see depend on your age group. Players aged 16 or older may see
-          rewarded videos, interstitials and banners. For younger players, only optional
-          rewarded videos are available on supported versions. Across both age groups,
-          Holovia uses different combinations of the following services:
+          rewarded videos, interstitials and banners. The services used depend on your
+          age group, app version and privacy choices. They can include the following:
         </p>
 
         <ul class="list">
@@ -538,31 +536,26 @@
         <h3>Players under 16 on Android and iOS</h3>
 
         <p>
-          On supported versions, the only ads offered in under-16 mode are optional reward
-          videos. You can choose a video for a revive or to complete a daily mission. In version
-          2.0.0.1, you still need to claim the mission reward. Earlier versions may offer a daily
-          streak increase instead. You can play without watching a video.
+          <strong>In the upcoming update</strong>, choosing “Under 16” turns off all ads,
+          including videos for revives and daily missions. Holovia does not start ad services
+          or preload ads in this mode. Direct Google AdMob videos for this group are disabled.
+          We do not request Apple tracking permission or start Tenjin in this mode.
+          Choosing to share Usage Stats does not turn on ads or purchases.
         </p>
 
         <p>
-          Holovia selects the <strong>Under16Contextual</strong> segment in Unity LevelPlay.
-          Its “Under16 Unity only” group is configured to use Unity Ads alone for rewarded
-          videos. Banner, interstitial and native ad delivery are off for this segment.
-          We request contextual ads, mark the session as child-directed, request a
-          general-audience content limit and use the providers’ available device-ID opt-out
-          controls. The app checks the reported ad network and the segment information available
-          to it before showing a reward video.
+          <strong>Some older versions</strong> offer optional contextual videos for a revive,
+          a daily mission or a streak increase. These versions can prepare a video before you
+          choose to watch it. They use child-directed settings in Unity LevelPlay and restrict
+          rewarded videos to Unity Ads. They do not offer banners or forced interstitials in
+          this mode. You can skip the videos and keep playing.
         </p>
 
         <p>
-          Once the age group is set and these restrictions are applied, the advertising software
-          can start and prepare an ad before you choose to watch one. LevelPlay, Unity Ads,
-          Google Mobile Ads components and their hosting providers may process an IP address,
-          approximate region, device and app details, ad availability, impressions, completion
-          events and fraud-prevention signals to deliver and secure the service. Selecting this
-          age group does not start Tenjin, request Apple tracking permission or ask a child for
-          personalized advertising consent through UMP. Turning off Usage Stats does not switch
-          off the separate ad service.
+          On those older versions, LevelPlay, Unity Ads, Google Mobile Ads components and their
+          hosting providers may process an IP address, approximate region, device and app
+          details, ad availability, impressions, completion events and fraud-prevention
+          signals to deliver and secure the service. Usage Stats is a separate choice.
         </p>
 
         <h3>Advertising measurement</h3>
@@ -623,8 +616,10 @@
           Apple App Store. Purchase options may include the Remove Ads Package and Supporter
           Package. Product identifiers, prices, order status, purchase status, and entitlement
           information may be processed by Unity and the relevant app store. Online purchases
-          are unavailable in offline or under-16 mode. This restriction on purchases is separate
-          from the advertising and usage statistics described in sections 9 and 5.1.
+          are unavailable in offline or under-16 mode. In the upcoming update, players
+          under 16 cannot open the paid shop, buy packages or start a store restore.
+          This does not remove benefits already unlocked on the device. Players can
+          still earn and spend in-game coins without paying real money.
         </p>
 
         <p>
@@ -941,12 +936,10 @@
         </p>
 
         <p>
-          Under-16 mode can still use the internet. On supported Android and
-          iOS versions, the <a href="#advertising-and-attribution">restricted advertising
-          service</a> can prepare optional contextual reward videos. If you choose Yes to <a
-          href="#basic-usage-statistics">Usage Stats</a>, the game can also send limited
-          counters. These choices do not unlock online gameplay. You can decline statistics, skip
-          videos and still play.
+          Under-16 mode can still use the internet. Choosing Yes to
+          <a href="#basic-usage-statistics">Usage Stats</a> allows limited counters to be sent.
+          You can decline and still play. Some older releases can also prepare
+          <a href="#advertising-and-attribution">optional videos</a>. Neither feature unlocks online gameplay.
         </p>
 
         <p>
