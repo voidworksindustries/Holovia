@@ -51,15 +51,27 @@
     <section class="stack">
 
       <article class="article">
-        <p><strong>Effective Date:</strong> 17 August 2026</p>
-        <p><strong>Last Updated:</strong> 16 September 2026</p>
-        <p><strong>Version:</strong> 1.3</p>
+        <p><strong>First effective:</strong> 17 August 2026</p>
+        <p><strong>Last Updated:</strong> 28 December 2026</p>
+        <p><strong>Version:</strong> 1.4</p>
         <p><strong>Data Controller:</strong> Flint Tilley, trading as Voidworks Industries</p>
         <p><strong>Address:</strong> Rozenstraat 2, 7102 CB Winterswijk, the Netherlands</p>
         <p>
           <strong>Contact:</strong>
           <a href="mailto:Flint.tilley@voidworks-Industries.com">Flint.tilley@voidworks-Industries.com</a>
         </p>
+      </article>
+
+      <article class="article">
+
+        <h2>What changed in version 1.4</h2>
+        <p>
+          We clarified how optional videos work for players under 16 on Android and iOS,
+          including what happens before a video plays. We also explain when scores and skins
+          become public, how solo targets and daily missions work, and what happens to shared
+          Game Center profiles when you delete an account. Some features depend on your app version.
+        </p>
+
       </article>
 
       <article class="article">
@@ -81,14 +93,25 @@
         </p>
 
         <p>
-          Using Holovia does not by itself constitute consent to every type of data
-          processing. Holovia requests an age category first, then asks for optional in-app privacy
-          choices where applicable. Google User Messaging Platform (UMP) handles advertising consent,
-          notification permission is requested by the operating system only after you enable
-          notifications, and Apple App Tracking Transparency (ATT) is shown separately on iOS after
-          the relevant 16+ choices. Other processing is carried out to provide requested features,
-          protect the Service, complete purchases, or pursue the purposes and legal bases described
-          below.
+          We ask for your age group before you play. Choosing an age group does not give
+          permission for optional analytics, crash reports, tracking or notifications. You can
+          play without agreeing to those choices.
+        </p>
+
+        <p>
+          Some features depend on your version of Holovia. In version 2.0.0.1, the menu can show
+          advertising choices for players aged 16 or older before the first run. On returning to
+          the menu after starting your first run, you may see separate choices for analytics and
+          crash reporting, or a basic usage statistics choice if you are under 16. For players aged
+          16 or older, opening Missions may trigger a notification permission request.
+          Sections 3, 5 and 9–10 explain these choices.
+        </p>
+
+        <p>
+          When you open the scoreboard, multiplayer or challenges, we may ask you to set up a
+          public profile. Agreeing to the online rules does not enable optional data collection.
+          Version checks, abuse prevention and checking for an existing profile can take place
+          before you choose a public name.
         </p>
 
       </article>
@@ -99,12 +122,12 @@
 
         <ul class="list">
           <li>Players select “Under 16” or “16 or older.” Under-16 mode keeps online gameplay features unavailable and does not create a Firebase account or start optional Firebase Analytics, Crashlytics, attribution, or push-notification services.</li>
-          <li>On supported Android releases, under-16 players may choose to watch restricted contextual rewarded ads for a revive or a Daily Streak increment. Under-16 mode does not use banner ads or forced interstitial ads. See <a href="#advertising-and-attribution">Advertising and attribution</a>.</li>
+          <li>On supported iOS and Android versions, players under 16 can choose to watch a contextual reward video. We configure this route for children and turn off banners, interstitials and native ads. <a href="#advertising-and-attribution">See how under-16 ads work</a>.</li>
           <li>In app versions that include Usage Stats, under-16 players can separately choose whether to send limited, aggregate usage totals to our own statistics service. This choice does not create an account, enable online play, enable Crashlytics, or control the separate contextual rewarded-ad route. See <a href="#basic-usage-statistics">Basic usage statistics</a>.</li>
           <li>In 16+ online mode, a pseudonymous Firebase account and related identifiers may be created to support online features.</li>
-          <li>Player-chosen display names, scores, and some challenge or lobby information may be visible to other players.</li>
+          <li>Other players may see your public name, score, rank and last published skin on leaderboards and as a score target during a solo run. They may also see information about a challenge or lobby you join.</li>
           <li>Multiplayer, spectating, challenge, leaderboard, replay, notification, analytics, and diagnostic data may be transmitted to cloud services.</li>
-          <li>Core progression such as coins, owned items, settings, and entitlements is primarily stored locally, but related scores, statistics, and online-feature data may also be stored online.</li>
+          <li>Progress is mainly saved on your device. If you set up an online profile, we can also receive a private snapshot of your coin balance, owned skins and skin progress. This is not a full online backup.</li>
           <li>Holovia uses advertising and attribution services, including Unity LevelPlay, Unity Ads, Google AdMob, and Tenjin.</li>
           <li>Voidworks Industries does not directly receive or store full payment-card information.</li>
           <li>Voidworks Industries does not sell personal data for money.</li>
@@ -153,12 +176,17 @@
         <h3>Notification Preferences</h3>
 
         <p>
-          If you enable notifications, Holovia processes your notification settings and may store
-          related information such as language, platform, app version, daily-mission status, and
-          streak timing. Holovia does not request notification permission or upload an FCM token at
-          startup. A token is used only after notification permission and the relevant in-game choice
-          allow notifications. When notifications are disabled, Holovia deletes the local and
-          server-side FCM token where available.
+          For eligible players aged 16 or older, your device can ask for notification permission
+          the first time you open Missions or when you choose to enable notifications in
+          Settings. Opening Missions does not grant permission. You can decline and still use
+          Missions.
+        </p>
+
+        <p>
+          With permission, Holovia can schedule local reminders. Remote notifications also
+          require an eligible online profile. Once those conditions are met, the app may register
+          or refresh a Firebase Cloud Messaging (FCM) token, including on later launches. Section
+          10 explains what is sent and how to switch it off.
         </p>
 
         <h3>Support Communications</h3>
@@ -179,7 +207,7 @@
 
         <ul class="list">
           <li>A locally generated player UUID</li>
-          <li>An anonymous Firebase Authentication user ID</li>
+          <li>Firebase Authentication user IDs for device accounts and, where applicable, Game Center verification</li>
           <li>Firebase Cloud Messaging registration tokens, only when notifications are enabled</li>
           <li>Tenjin installation identifiers</li>
           <li>Advertising identifiers, such as Android Advertising ID or Apple IDFA, when available and permitted</li>
@@ -188,7 +216,8 @@
           <li>Device model, operating system, platform, language, locale, and time zone</li>
           <li>App version, build information, package identifier, and SDK version</li>
           <li>Network, tracking-permission, and limited-ad-tracking status</li>
-          <li>Apple Game Center account information made available by Apple, such as the authenticated Game Center user name</li>
+          <li>Game Center name, player identifiers, scores and authentication proof used to verify a linked profile on iOS</li>
+          <li>App and device integrity signals and verification tokens used to protect online requests</li>
         </ul>
 
         <p>
@@ -249,25 +278,25 @@
           or messages encouraging an individual player to return.
         </p>
         <p>
-          Google Cloud receives the submissions on our behalf and adds them to daily totals in
-          Cloud Firestore. Network delivery processes technical information such as IP addresses
-          and HTTP headers. Our statistics handler does not write those details or individual
-          submissions into the statistics database. Project-level request logging for this
-          service is excluded from ordinary log storage. This does not mean that no technical
-          personal data is processed by the hosting infrastructure; Google may also process
-          service data under the terms described in section 8.
+          Google Cloud receives submissions and adds them to daily totals in Cloud Firestore.
+          Delivery involves technical information such as IP addresses and HTTP headers. To limit
+          abuse, our service may briefly keep a code derived from an IP address in memory to
+          count requests. We do not add that address or code to daily
+          statistics. The statistics database holds aggregate counts and temporary receipts to
+          prevent duplicate counting. Hosting infrastructure may process technical service data
+          as described in section 8.
         </p>
         <p>
           For under-16 players, the separate Usage Stats screen offers No and Yes before these
-          counters are collected. That choice does not enable advertising, detailed analytics
+          counters are collected. That choice does not enable advertising, detailed analytics,
           Crashlytics, or online gameplay and is not verified parental consent. The counters are
           aggregate daily totals and are not a crash-reporting or player-profile system. For players aged 16 and older,
           the existing Help Improve Holovia choice controls both detailed analytics and basic
           usage statistics; there is no additional Usage Stats prompt.
         </p>
         <p>
-          You can switch future collection off in Settings → Privacy &amp; Data: under-16 players
-          use Usage Stats; players aged 16 and older use Privacy Choices → Help Improve Holovia.
+          You can switch future collection off in Settings → Privacy &amp; Data. Under-16 players
+          use Usage Stats. Players aged 16 and older use Privacy Choices → Help Improve Holovia.
           Switching it off clears unsent counters and stops future collection through this route.
           Previously received totals cannot be linked to a player to remove that player's
           contribution separately. This does not limit rights concerning other information that
@@ -287,13 +316,27 @@
         </p>
 
         <p>
-          Some related information is transmitted to online services only when an online feature is
-          available and used. This includes player
-          names, identifiers, scores, games played, last-online timestamps, challenge and
-          multiplayer information, notification data, analytics events, diagnostics, and race replays.
-          Basic usage statistics may also be transmitted when the applicable Usage Stats or
-          Help Improve Holovia choice permits them, including in under-16 mode as described in
-          section 5.1. Therefore, not all gameplay-related information is stored only on the device.
+          In version 2.0.0.1, the game uses a rolling history of up to ten recent eligible runs
+          on your device to suggest daily mission goals. This can include counts, best efforts
+          and local replay references. Local progress also includes streak milestones, coin
+          bonuses, chest identifiers, assigned rewards and whether a reward has been claimed.
+          Saving the reward lets the game resume an interrupted opening without drawing a new
+          item.
+        </p>
+
+        <p>
+          After online setup, the game can send a private inventory snapshot to our service to
+          help us administer rewards and resolve delivery issues. It can include your account
+          identifier, coin balance, owned skin names, levels and experience points, app version
+          and platform. Other players do not receive this inventory list through the leaderboard.
+          The public skin is described in section 7.
+        </p>
+
+        <p>
+          Online features also use names, identifiers, scores, games played, timestamps,
+          multiplayer and challenge data, and shared replays. The separate choices for
+          notifications, analytics, crash reports and basic usage statistics are described in
+          sections 3, 5 and 10.
         </p>
 
         <p>
@@ -312,9 +355,42 @@
         <h3>Leaderboards</h3>
 
         <p>
-          Leaderboards may display your player name, unique player name, score, and rank.
-          Associated records may include your anonymous Firebase user ID, games played,
-          app version, platform, and timestamps.
+          In version 2.0.0.1, opening the Global tab with an eligible online profile can publish
+          your saved best scores across supported modes, including records from earlier runs. A
+          new personal best alone does not publish it to the Holovia global leaderboard. Earlier
+          versions may synchronize scores automatically. Challenge and multiplayer results, Apple
+          Game Center and optional analytics have separate data flows.
+        </p>
+
+        <p>
+          A leaderboard entry can include your public player ID, display name and suffix, score,
+          rank and the skin you last played with when you opened Global. The skin can change on a
+          later visit even without a new record. A default icon may appear when no skin is
+          available. Service records can also include your account ID, games played, run
+          duration, device model, platform, version and timestamps.
+        </p>
+
+        <h3>Solo score targets and results</h3>
+
+        <p>
+          In supported versions, Holovia may send a sample of public leaderboard entries to
+          eligible online players. This lets your name, score and skin appear as a target in
+          someone else’s solo game even when you are away. This does not connect you to that run.
+          The app uses the player’s personal best and recent success with targets to select goals
+          locally.
+        </p>
+
+        <p>
+          When online entries are unavailable, including in under-16 mode, the game can create
+          names and scores on the device. These simulated targets have no online profile and are
+          not submitted as real scores.
+        </p>
+
+        <p>
+          After you open Global, a results screen may send a game mode and run score to our
+          service to compare it with other players’ scores. This comparison does not create a
+          public entry. Version 2.0.0.1 skips this request when the score exceeds the best
+          already shared for that mode.
         </p>
 
         <h3>Challenges and Race Replays</h3>
@@ -341,7 +417,16 @@
           shared with the relevant opponent, spectator, and backend systems as required to
           provide the feature.
         </p>
+        <h3>Reporting and moderation</h3>
 
+        <p>
+          If you report someone, we may record both account IDs, the reason, where the report was
+          made, the game mode and app version, the reported player’s name, score and available
+          run verification details, the time and the review status. We use this information to
+          investigate abuse, apply the <a href="online-rules.html">Online Rules</a> and handle
+          appeals. Use the in-game report option or contact us. Do not send passwords or
+          authentication tokens.
+        </p>
       </article>
 
       <article class="article">
@@ -354,8 +439,9 @@
         </p>
 
         <ul class="list">
-          <li><strong>Firebase Authentication:</strong> creates and maintains a pseudonymous anonymous account and user ID for 16+ online features. Holovia uses anonymous authentication only, does not ask players for login credentials, and does not create this account in Under-16 or offline mode.</li>
-          <li><strong>Cloud Firestore:</strong> stores user profiles, display names, notification settings and tokens, leaderboards, statistics, challenges, lobbies, operation requests, results, ranks, and related metadata. Basic usage totals and temporary duplicate-submission receipts are stored separately from player profiles.</li>
+          <li><strong>Firebase Authentication</strong> provides a pseudonymous device account for eligible 16+ online services. On iOS, a separate Firebase identity can verify Game Center for a shared leaderboard profile. Holovia does not ask for your Apple password. Under-16 mode does not create a Firebase account.</li>
+          <li><strong>Firebase App Check</strong> uses verification services such as Apple App Attest or Google Play Integrity to help distinguish legitimate app requests from abuse.</li>
+          <li><strong>Cloud Firestore</strong> stores player and linked profile records, private inventory snapshots, scores, ranks, public score samples, moderation reports, notification settings and tokens, challenges, lobbies, operation requests and results. Basic usage totals and temporary duplicate receipts are kept separately from player profiles.</li>
           <li><strong>Firebase Realtime Database:</strong> synchronizes live multiplayer, spectating, presence, movement, action, world-state, disconnect, and version-status data.</li>
           <li><strong>Cloud Storage for Firebase:</strong> stores compressed challenge race-replay files in paths associated with a Firebase user ID.</li>
           <li><strong>Cloud Functions for Firebase and Cloud Run:</strong> perform backend processing for multiplayer, results, leaderboards, notifications, rate limits, fraud prevention, version checks, authenticated data access and deletion requests, scheduled cleanup, and receipt and aggregation of basic usage statistics.</li>
@@ -392,8 +478,10 @@
         <h2 id="advertising-and-attribution">9. Advertising and Attribution</h2>
 
         <p>
-          Holovia displays rewarded, interstitial, and banner advertisements. The current
-          advertising and attribution integration includes:
+          The ads you can see depend on your age group. Players aged 16 or older may see
+          rewarded videos, interstitials and banners. For younger players, only optional
+          rewarded videos are available on supported versions. Across both age groups,
+          Holovia uses different combinations of the following services:
         </p>
 
         <ul class="list">
@@ -410,53 +498,70 @@
           may make an ad request available to advertising demand partners in order to fill it.
         </p>
 
+        <h3>Players aged 16 or older</h3>
+
         <p>
-          In regions where consent is required, Google UMP displays and records the advertising
-          consent choices. Holovia requests ads and initializes LevelPlay only after UMP allows ad
-          requests. The UMP message covers the configured mediation partners, including LevelPlay/
-          ironSource, Unity Ads, and Google AdMob. If personalized advertising is declined, ads may
-          still be shown where permitted, and limited information may still be processed to deliver
-          contextual ads, limit repetition, provide rewards, maintain security, and prevent fraud.
+          Google’s User Messaging Platform (UMP) checks whether an advertising choice is needed
+          and presents a form where applicable. Holovia waits for UMP to permit ad requests
+          before starting LevelPlay for this age group. Depending on your choices and region, you
+          may still see contextual ads if you decline personalization. Delivery, frequency
+          limits, rewards and fraud prevention may involve technical information even then.
         </p>
 
         <p>
-          On supported Android releases, under-16 mode can offer only voluntary contextual rewarded
-          ads for a revive or a Daily Streak increment. It does not show under-16 players banner ads
-          or forced interstitial ads. Before this restricted route starts, Holovia marks the session
-          as child-directed, requests non-personalized treatment, opts out of device-ID use through
-          the available provider controls, applies a general-audience content limit, and selects the
-          dedicated <strong>Under16Contextual</strong> mediation segment. The configured child route
-          accepts only Unity Ads rewarded demand. Holovia blocks the ad for the launch if the reported
-          network or segment does not match that route.
+          On iOS, Holovia may separately request Apple App Tracking Transparency (ATT) permission
+          after the advertising choice permits measurement and online services are available.
+          This can happen before the separate analytics and crash-report choices. If you decline
+          ATT, Holovia does not authorize tracking through this route. You can still receive
+          contextual ads.
         </p>
 
         <p>
-          This restricted Android route starts Unity LevelPlay, Unity Ads and the Google Mobile Ads
-          SDK only after the age category and child-directed settings are applied. These SDKs and
-          their hosting infrastructure may still process technical information needed to deliver,
-          secure and measure the contextual ad, such as IP address, approximate country, device and
-          app information, ad availability, impressions, completion and fraud-prevention signals.
-          The under-16 route does not start Tenjin, does not request ATT, and does not use Google UMP
-          to ask the child for personalized-ad consent. Child advertising is currently disabled in
-          the iOS release configuration.
+          If your device has internet access but Holovia’s gameplay services are unavailable,
+          advertising consent and ad delivery can still work independently for eligible 16+
+          players. A connection error or offline gameplay does not by itself switch off all
+          network requests. You can review your options in Settings.
+        </p>
+
+        <h3>Players under 16 on Android and iOS</h3>
+
+        <p>
+          On supported versions, the only ads offered in under-16 mode are optional reward
+          videos. You can choose a video for a revive or to complete a daily mission. In version
+          2.0.0.1, you still need to claim the mission reward. Earlier versions may offer a daily
+          streak increase instead. You can play without watching a video.
         </p>
 
         <p>
-          On iOS, Holovia shows Apple's App Tracking Transparency prompt only after the relevant
-          16+ privacy choices and before requesting tracking access where the system requires it.
-          Under-16 and offline mode do not start ATT. Outside the restricted Android child-ad route,
-          under-16 and offline mode do not start advertising SDKs. Denying tracking permission
-          limits access to the IDFA but does not necessarily stop all contextual advertising or
-          processing based on non-advertising identifiers that is otherwise permitted.
+          Holovia selects the <strong>Under16Contextual</strong> segment in Unity LevelPlay.
+          Its “Under16 Unity only” group is configured to use Unity Ads alone for rewarded
+          videos. Banner, interstitial and native ad delivery are off for this segment.
+          We request contextual ads, mark the session as child-directed, request a
+          general-audience content limit and use the providers’ available device-ID opt-out
+          controls. The app checks the reported ad network and the segment information available
+          to it before showing a reward video.
         </p>
 
         <p>
-          Tenjin is connected only when advertising measurement is permitted. It may then be used
-          to measure installs, app opens, and advertising attribution. Depending on device and
-          permission settings, Tenjin may process an installation ID, advertising or vendor ID, IP
-          address, app and SDK version, operating system, device model, locale, country, and tracking
-          status. Tenjin is not started and attribution events are not sent in Under-16 or offline mode
-          or after advertising measurement permission is refused.
+          Once the age group is set and these restrictions are applied, the advertising software
+          can start and prepare an ad before you choose to watch one. LevelPlay, Unity Ads,
+          Google Mobile Ads components and their hosting providers may process an IP address,
+          approximate region, device and app details, ad availability, impressions, completion
+          events and fraud-prevention signals to deliver and secure the service. Selecting this
+          age group does not start Tenjin, request Apple tracking permission or ask a child for
+          personalized advertising consent through UMP. Turning off Usage Stats does not switch
+          off the separate ad service.
+        </p>
+
+        <h3>Advertising measurement</h3>
+
+        <p>
+          For players aged 16 or older, Holovia connects Tenjin only when advertising measurement
+          is permitted. On iOS this also requires ATT authorization. Tenjin may use an
+          installation identifier, advertising or vendor ID, IP address, app and SDK versions,
+          operating system, device model, locale, country and tracking status to measure
+          installs, app opens and campaign performance. We do not start Tenjin for under-16 users
+          or when advertising measurement is refused.
         </p>
 
         <p>
@@ -479,9 +584,11 @@
         <h2>10. Notifications</h2>
 
         <p>
-          Holovia can schedule local notifications on the device and can use Firebase Cloud
-          Messaging for remote notifications after you enable them. Remote notifications may concern expiring streaks,
-          daily missions, leaderboard changes, challenges, multiplayer, or important app updates.
+          Local reminders are scheduled on your device. Remote notifications use Firebase Cloud
+          Messaging and can cover missions, streaks, leaderboard changes, challenges, multiplayer
+          or app updates. If you have not decided yet, the system may ask when you first open
+          Missions on an eligible device. You can manage notifications in Settings or in your
+          device’s notification controls. Under-16 mode does not start remote push services.
         </p>
 
         <p>
@@ -503,9 +610,9 @@
           Holovia uses Unity In-App Purchasing to communicate with the Google Play Store and
           Apple App Store. Purchase options may include the Remove Ads Package and Supporter
           Package. Product identifiers, prices, order status, purchase status, and entitlement
-          information may be processed by Unity and the relevant app store. In offline or Under-16
-          mode, online purchases are unavailable and Holovia must not initialize purchase or cloud
-          services that are not needed for offline play.
+          information may be processed by Unity and the relevant app store. Online purchases
+          are unavailable in offline or under-16 mode. This restriction on purchases is separate
+          from the advertising and usage statistics described in sections 9 and 5.1.
         </p>
 
         <p>
@@ -515,13 +622,24 @@
           entitlements after a reinstall or device change.
         </p>
 
+        <h3>Game Center on iOS</h3>
+
         <p>
-          On iOS, Apple Game Center may be used for authentication, displaying Game Center features,
-          submitting high scores, and restoring high scores when that platform feature is enabled and
-          allowed. It is not used in Under-16 or offline mode. Apple may provide
-          Holovia with a Game Center user name and score information. Apple's processing is governed by the
-          <a href="https://www.apple.com/legal/privacy/"
-            target="_blank" rel="noopener noreferrer">Apple Privacy Policy</a>.
+          For eligible 16+ players who are already signed in to Game Center, Holovia can check
+          for a linked profile before asking for a name. Firebase verifies the Game Center
+          sign-in using a separate technical identity. Our service uses a coded link and device
+          account IDs to recognize the same player across devices. The app may receive your Game
+          Center name and scores. Apple handles its data under the <a
+          href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener
+          noreferrer">Apple Privacy Policy</a>.
+        </p>
+
+        <p>
+          Linked devices share a public leaderboard name, suffix, player ID and highest score for
+          each mode. We keep the highest score across devices. This does not transfer your coins,
+          skins, purchases, settings, privacy choices or replay ownership. In version 2.0.0.1,
+          using the Game Center leaderboard button can also send supported high scores to Apple.
+          This is separate from publishing to Holovia’s Global tab.
         </p>
 
       </article>
@@ -560,7 +678,8 @@
 
         <ul class="list">
           <li>Create and maintain a pseudonymous online player identity</li>
-          <li>Provide leaderboards, challenges, multiplayer, spectating, replay, sharing, and version-check features</li>
+          <li>Provide leaderboards, shared Game Center profiles, solo score targets, score comparisons, challenges, multiplayer, spectating, replay, sharing and version checks</li>
+          <li>Use local run history to adjust mission goals, resume pending rewards and reconcile online reward records</li>
           <li>Synchronize gameplay and determine challenge or multiplayer results</li>
           <li>Send requested or permitted local and remote notifications</li>
           <li>Provide purchases, restore entitlements, and respond to transaction problems</li>
@@ -587,9 +706,9 @@
         </p>
 
         <ul class="list">
-          <li><strong>Performance of a contract or steps requested by you:</strong> providing gameplay, online features, purchases, restoration, and support.</li>
+          <li><strong>Performance of a contract or steps you request</strong> covers processing needed to provide gameplay, rewards, requested online features such as leaderboards and linked profiles, purchases, restoration and support.</li>
           <li><strong>Consent:</strong> advertising choices collected by Google UMP, “Help Improve Holovia,” “Share Crash Reports,” Apple tracking permission, push-notification permission, and other processing where consent is legally required.</li>
-          <li><strong>Legitimate interests:</strong> operating and improving Holovia, basic service measurement, maintaining security and stability, preventing abuse and fraud, and protecting users and the Service, where those interests are not overridden by user rights.</li>
+          <li><strong>Legitimate interests</strong> include maintaining service reliability, preventing abuse and fraud, reviewing player reports, protecting players and measuring basic service use, subject to your rights and interests. We give particular weight to the interests of children.</li>
           <li><strong>Legal obligations:</strong> retaining or disclosing information where required by law, tax, accounting, consumer-protection, platform, or valid legal-process requirements.</li>
           <li><strong>Protection of vital interests or public interest:</strong> only where applicable in an exceptional safety or legal situation.</li>
         </ul>
@@ -622,7 +741,7 @@
           <li>Tenjin and configured marketing partners for mobile attribution and campaign measurement</li>
           <li>Apple for App Store purchases, Game Center, platform services, and device permissions</li>
           <li>GitHub for website hosting and security</li>
-          <li>Other players when a leaderboard, public challenge, multiplayer, spectating, or sharing feature requires it</li>
+          <li>Other players who see public leaderboard entries, solo score targets, public challenges, multiplayer activity, spectator information or shared replays as described in section 7</li>
           <li>Professional advisers, authorities, courts, or other parties where reasonably necessary to establish, exercise, or defend legal claims, protect users, investigate abuse, or comply with law</li>
           <li>A successor or prospective successor in connection with a merger, acquisition, financing, reorganization, or sale of all or part of the business, subject to appropriate safeguards</li>
         </ul>
@@ -647,7 +766,10 @@
         </p>
 
         <ul class="list">
-          <li>Local save data remains until it is overwritten, reset, cleared, or removed with the app.</li>
+          <li>Local save data remains until overwritten, reset or removed. Personal daily missions keep up to ten recent eligible run summaries. New summaries replace the oldest. Pending chest records support delivery after an interruption. Completion records may remain in your save to prevent duplicate rewards.</li>
+          <li>The app normally refreshes its local list of public score targets after six hours and can use it for up to 24 hours for the same eligible profile. An expired copy may remain in local storage until replaced or cleared. Previously downloaded names and scores may therefore take time to disappear from other devices.</li>
+          <li>Player reports are marked to expire after 365 days. Short-term reporting limits use separate records marked to expire after one day. Deletion can occur earlier, and limited records may be kept longer for the reasons below.</li>
+          <li>Private inventory snapshots and Game Center links are kept with the relevant online accounts. See section 19 for what happens when a linked device profile is deleted.</li>
           <li>Basic usage statistics use a local queue of at most four sealed submissions. Batches older than the previous UTC day are discarded when the app next processes the queue. If the app stays closed, local data remains until that processing occurs, collection is switched off, or app data is removed. Local choices and the marker used for daily counting remain until changed, replaced or cleared.</li>
           <li>Server-side basic usage receipts contain an expiry time and are keyed by a hash of the random submission identifier and date. They expire three days after the start of the submission's UTC day. Basic usage totals expire 90 days after that day's start. Automatic deletion is asynchronous.</li>
           <li>Multiplayer operation requests are generally configured to expire after approximately 24 hours.</li>
@@ -737,6 +859,28 @@
           through the destination selected in the device share window. Private staging exports
           older than approximately seven days may be removed automatically by Holovia.
         </p>
+        <p>
+          On supported versions, your export includes the skin identifier published with each
+          score where available, including shared Game Center scores. It excludes other devices’
+          private records. Older exports may omit these identifiers. Contact us if you need
+          additional information or a correction.
+        </p>
+
+        <p>
+          If you use Game Center on several devices, supported iOS versions let you choose
+          between removing this device’s online profile and deleting your entire linked Holovia
+          account. Removing one device leaves the shared name and best scores available to the
+          remaining devices. Choosing full deletion requires verification through the linked
+          Game Center account. It removes the linked Holovia profiles, shared leaderboard records
+          and the separate Firebase sign-in used for verification. Offline progress and your
+          Apple account remain. Section 16 explains when limited records may be retained.
+        </p>
+
+        <p>
+          Earlier versions can remove only the current device’s online profile. A separate
+          verification sign-in may remain. If you have lost access to a device or need help
+          deleting a remaining record, contact us using the options below.
+        </p>
 
         <p>
           The in-game <strong>Delete Account &amp; Data</strong> control can be used to request
@@ -776,25 +920,26 @@
         <h2>20. Children and Younger Users</h2>
 
         <p>
-          Holovia asks for an age category of “Under 16” or “16 or older.” When a user selects
-          “Under 16,” Holovia does not create a Firebase account or start optional Firebase
-          Analytics, crash reporting, Tenjin, push-notification or ATT services. On supported
-          Android releases, the restricted contextual rewarded-ad route described in section 9
-          may start advertising SDKs after child-directed settings are applied. This route is
-          currently disabled for under-16 users on iOS.
-          Multiplayer, challenges, spectating, leaderboards, online replays and online score
-          submission remain unavailable. In versions with Usage Stats, a separate choice can
-          enable the limited statistics connection described in section 5.1. Under-16 mode is
-          therefore not a promise of no network processing when Usage Stats or the supported
-          contextual rewarded-ad route is enabled.
+          If you choose “Under 16”, Holovia keeps online gameplay off. You cannot publish a
+          score, enter online multiplayer or challenges, spectate or use online replays. The game
+          does not create a Firebase account or start optional Firebase Analytics, Crashlytics,
+          Tenjin, push notifications or Apple tracking requests in this mode. Solo goals can use
+          simulated players generated on your device.
         </p>
 
         <p>
-          Holovia does not ask for a date of birth, real name, postal address, or direct contact
-          details during normal gameplay. A public display name and pseudonymous online identifiers
-          are requested only from 16+ players who choose to use online features. Under-16 players are
-          not asked for an online username. Players who use online features must not use a real name
-          or other identifying information as their player name.
+          Under-16 mode can still use the internet. On supported Android and
+          iOS versions, the <a href="#advertising-and-attribution">restricted advertising
+          service</a> can prepare optional contextual reward videos. If you choose Yes to <a
+          href="#basic-usage-statistics">Usage Stats</a>, the game can also send limited
+          counters. These choices do not unlock online gameplay. You can decline statistics, skip
+          videos and still play.
+        </p>
+
+        <p>
+          Holovia does not ask for your date of birth, real name, postal address or direct
+          contact details during ordinary play. Under-16 players do not need an online username.
+          If you create a public profile, choose a name that does not identify you.
         </p>
 
         <p>
