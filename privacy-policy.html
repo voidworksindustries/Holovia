@@ -52,8 +52,8 @@
 
       <article class="article">
         <p><strong>First effective:</strong> 17 August 2026</p>
-        <p><strong>Last Updated:</strong> 28 December 2026</p>
-        <p><strong>Version:</strong> 1.7</p>
+        <p><strong>Last Updated:</strong> 29 December 2026</p>
+        <p><strong>Version:</strong> 1.8</p>
         <p><a href="privacy-request.html">Request your data or delete your Holovia account</a></p>
         <p><strong>Data Controller:</strong> Flint Tilley, trading as Voidworks Industries</p>
         <p><strong>Address:</strong> Rozenstraat 2, 7102 CB Winterswijk, the Netherlands</p>
@@ -65,13 +65,15 @@
 
       <article class="article">
 
-        <h2>What changed in version 1.7</h2>
+        <h2>What changed in version 1.8</h2>
         <p>
-          In the upcoming Android and iOS update, players under 16 keep their game statistics
-          on their device. Holovia sends no gameplay analytics or basic usage totals for them.
-          Ads and real-money purchases are also off for this group. The update removes
-          Tenjin for everyone. Sections 5.1, 9 and 11 explain how older versions differ.
-          Updating this notice does not change the app already installed on your device.
+          In the upcoming Android and iOS update, you choose your age group on a slider.
+          Players under 18 and players with the Supporter Pack will see no ads, including
+          optional videos. Online play and the paid shop remain available from age 16.
+          Players under 16 keep their game statistics on their device. Holovia sends no
+          gameplay analytics or basic usage totals for them. The update also removes Tenjin.
+          Sections 5.1, 9 and 11 explain how older versions differ. Updating this notice
+          does not change the app already installed on your device.
         </p>
 
       </article>
@@ -95,18 +97,20 @@
         </p>
 
         <p>
-          We ask for your age group before you play. Choosing an age group does not give
-          permission for optional analytics, crash reports, tracking or notifications. You can
-          play without agreeing to those choices.
+          We ask for your age group before you play. In the upcoming update, tap or drag
+          the slider to choose <strong>Under 13, 13–15, 16–17 or 18+</strong>, then confirm.
+          No age is selected for you the first time. Choosing a group does not give permission
+          for ads, optional analytics, crash reports, tracking or notifications. You can play
+          without agreeing to those choices.
         </p>
 
         <p>
-          Some features depend on your version of Holovia. In version 2.0.0.1, the menu can show
-          advertising choices for players aged 16 or older before the first run. If you are 16
-          or older, you may see separate choices for analytics and crash reports when you
-          return to the menu after starting your first run. Opening Missions may also
-          trigger a notification permission request for this age group.
-          Sections 3, 5 and 9–10 explain these choices.
+          If your version still shows two age buttons, you may see advertising choices from
+          age 16 before your first run. In the update with the slider, only eligible players
+          aged 18 or older can see those choices. From age 16, you may see separate choices
+          for analytics and crash reports after starting your first run. Opening Missions
+          may also trigger a notification permission request. Sections 3, 5 and 9–10
+          explain these choices.
         </p>
 
         <p>
@@ -123,8 +127,8 @@
         <h2>2. Important Summary</h2>
 
         <ul class="list">
-          <li>Players select “Under 16” or “16 or older.” Under-16 mode keeps online gameplay features unavailable and does not create a Firebase account or start optional Firebase Analytics, Crashlytics, attribution, or push-notification services.</li>
-          <li>In the upcoming update, players under 16 can play without ads or real-money purchases. They can still spend coins earned in the game. <a href="#advertising-and-attribution">See how older versions differ</a>.</li>
+          <li>In the upcoming update, both groups below 16 play offline. The game does not create a Firebase account for them or start optional analytics, crash reporting, attribution or push notifications. They can spend earned coins and cannot make real-money purchases.</li>
+          <li>Players aged 16–17 can use online features and the paid shop. Ads are off for everyone under 18 and anyone with the Supporter Pack. <a href="#advertising-and-attribution">See how older versions differ</a>.</li>
           <li>In the upcoming update, players under 16 keep their personal game statistics on the device. There is no Usage Stats prompt. See <a href="#basic-usage-statistics">Basic usage statistics</a> for older versions.</li>
           <li>In 16+ online mode, a pseudonymous Firebase account and related identifiers may be created to support online features.</li>
           <li>Other players may see your public name, score, rank and last published skin on leaderboards and as a score target during a solo run. They may also see information about a challenge or lobby you join.</li>
@@ -159,12 +163,17 @@
         <h3>Age Category and Advertising Choice</h3>
 
         <p>
-          Holovia asks whether the user is “Under 16” or “16 or older” and stores the selection
-          locally without asking for a date of birth. If basic usage statistics are enabled,
-          the selected broad age category is also included in those submissions. Under-16 mode
-          blocks multiplayer, challenges, spectating, leaderboards, online replays and score
-          uploads. Basic usage statistics are a separate, optional connection described below.
-          Existing players may see the age request again when the privacy-state version changes.
+          The slider saves the group you confirm on your device. We do not ask for your
+          date of birth. Older versions only asked whether you were under 16 or 16 or older.
+          If you answered that question, the update asks you to choose again once because
+          the old answer cannot identify your new group. You can change your answer in
+          <strong>Settings → Privacy &amp; Data → Age Group</strong>.
+        </p>
+        <p>
+          If you select Under 13 or 13–15, multiplayer, challenges, spectating, leaderboards,
+          online replays and score uploads stay off. If you are 16 or older and opt into
+          basic usage statistics, those submissions use a single “16 or older” category
+          for both 16–17 and 18+. Your slider selection is not displayed on your profile.
         </p>
 
         <h3>Optional Privacy Choices</h3>
@@ -274,7 +283,7 @@
           totals measure active installations playing supported rounds, not verified individuals.
         </p>
         <p>
-          Each submission contains a protocol version, a UTC date, the selected broad age group
+          Each submission contains a protocol version, a UTC date, a broad age category
           (16 or older in the upcoming update), a random submission identifier and fixed counters. New
           submissions receive new identifiers; an identifier is reused only when retrying the
           same submission to avoid counting it twice. These submissions contain no player name,
@@ -293,7 +302,7 @@
           as described in section 8.
         </p>
         <p>
-          If you select Under 16 in the upcoming update, the game stops measuring usage,
+          If you choose either group below 16 in the upcoming update, the game stops measuring usage,
           discards unsent counters and keeps your personal game statistics on your device.
           An earlier Yes does not override this setting. Older versions can still show Usage
           Stats and attempt to send counters if you enabled them. Our server rejects submissions
@@ -494,9 +503,11 @@
         <h2 id="advertising-and-attribution">9. Advertising and Attribution</h2>
 
         <p>
-          The ads you can see depend on your age group. Players aged 16 or older may see
-          rewarded videos, interstitials and banners. The services used depend on your
-          age group, app version and privacy choices. They can include the following:
+          In the upcoming Android and iOS update, only players who select <strong>18+</strong>
+          can receive ads. Holovia checks store purchases first. While that check is pending
+          or if the Supporter Pack is active, Holovia does not request ads or offer rewarded
+          videos. In some older versions, players aged 16 or older may also see ads.
+          The advertising services used depend on your version and privacy choices.
         </p>
 
         <ul class="list">
@@ -513,14 +524,17 @@
           may make an ad request available to advertising demand partners in order to fill it.
         </p>
 
-        <h3>Players aged 16 or older</h3>
+        <h3>Advertising for eligible players</h3>
 
         <p>
+          Eligible players may see banners, ads between rounds and optional videos for rewards.
           Google’s User Messaging Platform (UMP) checks whether an advertising choice is needed
           and presents a form where applicable. Holovia waits for UMP to permit ad requests
-          before starting LevelPlay for this age group. Depending on your choices and region, you
-          may still see contextual ads if you decline personalization. Delivery, frequency
-          limits, rewards and fraud prevention may involve technical information even then.
+          before starting LevelPlay. In the upcoming update, when UMP reports that a choice
+          was recorded, Holovia also checks for permission to store or access information on
+          your device. Declining personalization can still allow contextual ads if the other
+          required permissions are in place. Delivery, frequency limits, rewards and fraud
+          prevention may involve technical information even then.
         </p>
 
         <p>
@@ -532,25 +546,25 @@
         </p>
 
         <p>
-          If your device has internet access but Holovia’s gameplay services are unavailable,
-          advertising consent and ad delivery can still work independently for eligible 16+
-          players. A connection error or offline gameplay does not by itself switch off all
-          network requests. You can review your options in Settings.
+          An internet connection can still allow network requests while you play offline.
+          In the upcoming update, ads also require the purchase check described above.
+          You can review available options in Settings.
         </p>
 
-        <h3>Players under 16 on Android and iOS</h3>
+        <h3>Players under 18 on Android and iOS</h3>
 
         <p>
-          <strong>In the upcoming update</strong>, choosing “Under 16” turns off all ads,
-          including videos for revives and daily missions. Holovia does not start ad services
-          or preload ads in this mode. Direct Google AdMob videos for this group are disabled.
-          We do not request Apple tracking permission in this mode. There is no separate
-          Usage Stats choice for players under 16 in this update.
+          <strong>In the upcoming update</strong>, the Under 13, 13–15 and 16–17 groups
+          receive no banners, ads between rounds or videos for revives or daily missions.
+          Holovia does not start advertising services for those groups or preload ads for them.
+          There is no Google ad consent form or Apple tracking request for these groups.
+          Changing from 18+ to a younger group stops new ad requests and clears cached ads.
+          Players under 16 also receive no separate Usage Stats prompt.
         </p>
 
         <p>
-          <strong>Some older versions</strong> offer optional contextual videos for a revive,
-          a daily mission or a streak increase. These versions can prepare a video before you
+          <strong>Some older versions</strong> offer players under 16 optional contextual videos
+          for a revive, a daily mission or a streak increase. These versions can prepare a video before you
           choose to watch it. They use child-directed settings in Unity LevelPlay and restrict
           rewarded videos to Unity Ads. They do not offer banners or forced interstitials in
           this mode. You can skip the videos and keep playing.
@@ -918,8 +932,8 @@
           Players aged 16 and older can reopen Privacy Choices in Settings → Privacy &amp; Data
           to change optional analytics and crash reporting. Help Improve Holovia also controls their
           basic usage statistics. Older versions may have a separate Usage Stats switch for
-          players under 16. Changes apply to future processing. Where supported, advertising choices
-          can be reopened through the UMP privacy controls. You can manage notification permission and
+          players under 16. Changes apply to future processing. Eligible players can reopen
+          available UMP advertising controls in Privacy &amp; Data. You can manage notification permission and
           advertising identifiers in device settings.
           On iOS, tracking permission can be changed in the system's Privacy &amp; Security settings.
           Privacy controls may also be available inside an advertisement or through the relevant provider.
@@ -932,7 +946,7 @@
         <h2>20. Children and Younger Users</h2>
 
         <p>
-          If you choose “Under 16”, Holovia keeps online gameplay off. You cannot publish a
+          If you are under 16, Holovia keeps online gameplay off. You cannot publish a
           score, enter online multiplayer or challenges, spectate or use online replays. The game
           does not create a Firebase account or start optional Firebase Analytics, Crashlytics,
           push notifications or Apple tracking requests in this mode. Solo goals can use
@@ -940,7 +954,9 @@
         </p>
 
         <p>
-          In the upcoming update, your personal game statistics stay on the device in Under 16 mode.
+          In the upcoming update, both groups below 16 keep personal game statistics on the device.
+          At 16–17, you can use online features and choose whether to share analytics and crash
+          reports. Ads stay off until 18, including optional videos.
           Some older versions can still try to send <a href="#basic-usage-statistics">usage counters</a>
           or prepare <a href="#advertising-and-attribution">optional videos</a>. Our server rejects
           usage counters marked under 16. You can update the app or turn off Usage Stats in older
