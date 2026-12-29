@@ -53,7 +53,7 @@
       <article class="article">
         <p><strong>First effective:</strong> 17 August 2026</p>
         <p><strong>Last Updated:</strong> 29 December 2026</p>
-        <p><strong>Version:</strong> 1.8</p>
+        <p><strong>Version:</strong> 1.9</p>
         <p><a href="privacy-request.html">Request your data or delete your Holovia account</a></p>
         <p><strong>Data Controller:</strong> Flint Tilley, trading as Voidworks Industries</p>
         <p><strong>Address:</strong> Rozenstraat 2, 7102 CB Winterswijk, the Netherlands</p>
@@ -65,11 +65,12 @@
 
       <article class="article">
 
-        <h2>What changed in version 1.8</h2>
+        <h2>What changed in version 1.9</h2>
         <p>
           In the upcoming Android and iOS update, you choose your age group on a slider.
-          Players under 18 and players with the Supporter Pack will see no ads, including
-          optional videos. Online play and the paid shop remain available from age 16.
+          Players under 16 and Supporter Pack owners see no ads. At 16–17, you can choose
+          to watch a video for a revive or a daily mission. Online play and the paid shop
+          remain available from age 16.
           Players under 16 keep their game statistics on their device. Holovia sends no
           gameplay analytics or basic usage totals for them. The update also removes Tenjin.
           Sections 5.1, 9 and 11 explain how older versions differ. Updating this notice
@@ -105,9 +106,9 @@
         </p>
 
         <p>
-          If your version still shows two age buttons, you may see advertising choices from
-          age 16 before your first run. In the update with the slider, only eligible players
-          aged 18 or older can see those choices. From age 16, you may see separate choices
+          From age 16, Google may ask about advertising privacy before your first run.
+          At 16–17, Holovia limits ads to optional videos in the update with the slider.
+          You may also see separate choices
           for analytics and crash reports after starting your first run. Opening Missions
           may also trigger a notification permission request. Sections 3, 5 and 9–10
           explain these choices.
@@ -128,7 +129,7 @@
 
         <ul class="list">
           <li>In the upcoming update, both groups below 16 play offline. The game does not create a Firebase account for them or start optional analytics, crash reporting, attribution or push notifications. They can spend earned coins and cannot make real-money purchases.</li>
-          <li>Players aged 16–17 can use online features and the paid shop. Ads are off for everyone under 18 and anyone with the Supporter Pack. <a href="#advertising-and-attribution">See how older versions differ</a>.</li>
+          <li>Players aged 16–17 can use online features and the paid shop. Only optional reward videos are available to this group. Players under 16 and Supporter Pack owners see no ads. <a href="#advertising-and-attribution">See how advertising works</a>.</li>
           <li>In the upcoming update, players under 16 keep their personal game statistics on the device. There is no Usage Stats prompt. See <a href="#basic-usage-statistics">Basic usage statistics</a> for older versions.</li>
           <li>In 16+ online mode, a pseudonymous Firebase account and related identifiers may be created to support online features.</li>
           <li>Other players may see your public name, score, rank and last published skin on leaderboards and as a score target during a solo run. They may also see information about a challenge or lobby you join.</li>
@@ -503,11 +504,10 @@
         <h2 id="advertising-and-attribution">9. Advertising and Attribution</h2>
 
         <p>
-          In the upcoming Android and iOS update, only players who select <strong>18+</strong>
-          can receive ads. Holovia checks store purchases first. While that check is pending
-          or if the Supporter Pack is active, Holovia does not request ads or offer rewarded
-          videos. In some older versions, players aged 16 or older may also see ads.
-          The advertising services used depend on your version and privacy choices.
+          In the upcoming Android and iOS update, Holovia checks your age group and store
+          purchases before requesting ads. If your age is unknown, you are under 16, the
+          purchase check is incomplete or you own the Supporter Pack, Holovia does not
+          request ads. This includes optional reward videos.
         </p>
 
         <ul class="list">
@@ -527,10 +527,11 @@
         <h3>Advertising for eligible players</h3>
 
         <p>
-          Eligible players may see banners, ads between rounds and optional videos for rewards.
+          In the upcoming update, only the <strong>18+</strong> group can see banners and
+          ads between rounds. Players aged 16 and over may be offered optional videos.
           Google’s User Messaging Platform (UMP) checks whether an advertising choice is needed
           and presents a form where applicable. Holovia waits for UMP to permit ad requests
-          before starting LevelPlay. In the upcoming update, when UMP reports that a choice
+          before requesting ads. In the upcoming update, when UMP reports that a choice
           was recorded, Holovia also checks for permission to store or access information on
           your device. Declining personalization can still allow contextual ads if the other
           required permissions are in place. Delivery, frequency limits, rewards and fraud
@@ -538,7 +539,7 @@
         </p>
 
         <p>
-          On iOS, Holovia may separately request Apple App Tracking Transparency (ATT) permission
+          On iOS, Holovia may ask the 18+ group for Apple App Tracking Transparency (ATT) permission
           after the advertising choice permits measurement and online services are available.
           This can happen before the separate analytics and crash-report choices. If you decline
           ATT, Holovia does not authorize tracking through this route. You can still receive
@@ -554,12 +555,22 @@
         <h3>Players under 18 on Android and iOS</h3>
 
         <p>
-          <strong>In the upcoming update</strong>, the Under 13, 13–15 and 16–17 groups
-          receive no banners, ads between rounds or videos for revives or daily missions.
-          Holovia does not start advertising services for those groups or preload ads for them.
-          There is no Google ad consent form or Apple tracking request for these groups.
-          Changing from 18+ to a younger group stops new ad requests and clears cached ads.
-          Players under 16 also receive no separate Usage Stats prompt.
+          <strong>Under 13 and 13–15.</strong> In the upcoming update, Holovia does not
+          start advertising services or preload ads for these groups. There is no Google ad
+          consent form, Apple tracking request or separate Usage Stats prompt.
+          </p>
+          <p>
+          <strong>16–17.</strong> Once the checks above pass, Holovia may preload a Google
+          AdMob video. You choose whether to watch it for a revive or a daily mission.
+          Holovia sends Google a teen age signal, disables ad personalization and requests
+          ads rated for general audiences. This route does not use LevelPlay or ask for
+          Apple tracking permission. Google can still process technical information such as
+          your IP address for delivery and fraud prevention.
+          </p>
+          <p>
+          Changing age groups invalidates cached ads. If the advertising service has
+          already started, you may need to restart Holovia before seeing ads again.
+          You can keep playing without watching videos.
         </p>
 
         <p>
@@ -956,7 +967,7 @@
         <p>
           In the upcoming update, both groups below 16 keep personal game statistics on the device.
           At 16–17, you can use online features and choose whether to share analytics and crash
-          reports. Ads stay off until 18, including optional videos.
+          reports. The only ads available at 16–17 are optional reward videos, as described in section 9.
           Some older versions can still try to send <a href="#basic-usage-statistics">usage counters</a>
           or prepare <a href="#advertising-and-attribution">optional videos</a>. Our server rejects
           usage counters marked under 16. You can update the app or turn off Usage Stats in older
