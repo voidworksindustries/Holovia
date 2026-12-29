@@ -53,7 +53,7 @@
       <article class="article">
         <p><strong>First effective:</strong> 17 August 2026</p>
         <p><strong>Last Updated:</strong> 29 December 2026</p>
-        <p><strong>Version:</strong> 1.9</p>
+        <p><strong>Version:</strong> 1.10</p>
         <p><a href="privacy-request.html">Request your data or delete your Holovia account</a></p>
         <p><strong>Data Controller:</strong> Flint Tilley, trading as Voidworks Industries</p>
         <p><strong>Address:</strong> Rozenstraat 2, 7102 CB Winterswijk, the Netherlands</p>
@@ -65,12 +65,12 @@
 
       <article class="article">
 
-        <h2>What changed in version 1.9</h2>
+        <h2>What changed in version 1.10</h2>
         <p>
           In the upcoming Android and iOS update, you choose your age group on a slider.
-          Players under 16 and Supporter Pack owners see no ads. At 16–17, you can choose
-          to watch a video for a revive or a daily mission. Online play and the paid shop
-          remain available from age 16.
+          If you are under 18, the only ads you may see are videos you choose to watch
+          for a revive or a daily mission. A video can load before you choose.
+          Supporter Pack owners see no ads. Online play and the paid shop start at 16.
           Players under 16 keep their game statistics on their device. Holovia sends no
           gameplay analytics or basic usage totals for them. The update also removes Tenjin.
           Sections 5.1, 9 and 11 explain how older versions differ. Updating this notice
@@ -100,15 +100,15 @@
         <p>
           We ask for your age group before you play. In the upcoming update, tap or drag
           the slider to choose <strong>Under 13, 13–15, 16–17 or 18+</strong>, then confirm.
-          No age is selected for you the first time. Choosing a group does not give permission
-          for ads, optional analytics, crash reports, tracking or notifications. You can play
-          without agreeing to those choices.
+          No age is selected for you the first time. Your answer determines which features
+          are available. It is not consent to tracking, ad personalization, analytics,
+          crash reporting or notifications. You can play without watching videos.
         </p>
 
         <p>
           From age 16, Google may ask about advertising privacy before your first run.
-          At 16–17, Holovia limits ads to optional videos in the update with the slider.
-          You may also see separate choices
+          If you are under 16, Holovia skips this form and uses the limited video settings
+          described in <a href="#advertising-and-attribution">section 9</a>. From age 16, you may also see separate choices
           for analytics and crash reports after starting your first run. Opening Missions
           may also trigger a notification permission request. Sections 3, 5 and 9–10
           explain these choices.
@@ -128,8 +128,8 @@
         <h2>2. Important Summary</h2>
 
         <ul class="list">
-          <li>In the upcoming update, both groups below 16 play offline. The game does not create a Firebase account for them or start optional analytics, crash reporting, attribution or push notifications. They can spend earned coins and cannot make real-money purchases.</li>
-          <li>Players aged 16–17 can use online features and the paid shop. Only optional reward videos are available to this group. Players under 16 and Supporter Pack owners see no ads. <a href="#advertising-and-attribution">See how advertising works</a>.</li>
+          <li>Players under 16 play solo. Holovia does not create a Firebase account or start optional analytics, crash reporting, attribution or push notifications for them. They can spend earned coins. A store check and video preloading can still connect to the internet.</li>
+          <li>Online play and the paid shop start at 16. Players under 18 may choose to watch a reward video. Supporter Pack owners see no ads. <a href="#advertising-and-attribution">See how advertising works</a>.</li>
           <li>In the upcoming update, players under 16 keep their personal game statistics on the device. There is no Usage Stats prompt. See <a href="#basic-usage-statistics">Basic usage statistics</a> for older versions.</li>
           <li>In 16+ online mode, a pseudonymous Firebase account and related identifiers may be created to support online features.</li>
           <li>Other players may see your public name, score, rank and last published skin on leaderboards and as a score target during a solo run. They may also see information about a challenge or lobby you join.</li>
@@ -222,7 +222,7 @@
           <li>Firebase Authentication user IDs for device accounts and, where applicable, Game Center verification</li>
           <li>Firebase Cloud Messaging registration tokens, only when notifications are enabled</li>
           <li>Tenjin installation identifiers in older versions only</li>
-          <li>Advertising identifiers, such as Android Advertising ID or Apple IDFA, when available and permitted</li>
+          <li>Advertising identifiers where available and permitted in your version. The upcoming Android update removes the advertising ID permission. On iOS only the 18+ group may be asked for tracking permission.</li>
           <li>Other platform or device identifiers, such as an app-set or vendor identifier</li>
           <li>IP address and an approximate country or region inferred from technical information</li>
           <li>Device model, operating system, platform, language, locale, and time zone</li>
@@ -504,10 +504,11 @@
         <h2 id="advertising-and-attribution">9. Advertising and Attribution</h2>
 
         <p>
-          In the upcoming Android and iOS update, Holovia checks your age group and store
-          purchases before requesting ads. If your age is unknown, you are under 16, the
-          purchase check is incomplete or you own the Supporter Pack, Holovia does not
-          request ads. This includes optional reward videos.
+          In the upcoming Android and iOS update, Holovia checks your age group and
+          whether you have the Supporter Pack before requesting ads. If your age is unknown,
+          the purchase check is incomplete or you own the Supporter Pack, Holovia requests
+          no ads, including reward videos. The older Remove Ads package stops forced ads
+          but still allows optional videos.
         </p>
 
         <ul class="list">
@@ -528,8 +529,8 @@
 
         <p>
           In the upcoming update, only the <strong>18+</strong> group can see banners and
-          ads between rounds. Players aged 16 and over may be offered optional videos.
-          Google’s User Messaging Platform (UMP) checks whether an advertising choice is needed
+          ads between rounds through Unity LevelPlay. Reward videos may be available at any age.
+          For players aged 16 and over, Google’s User Messaging Platform (UMP) checks whether an advertising choice is needed
           and presents a form where applicable. Holovia waits for UMP to permit ad requests
           before requesting ads. In the upcoming update, when UMP reports that a choice
           was recorded, Holovia also checks for permission to store or access information on
@@ -555,9 +556,24 @@
         <h3>Players under 18 on Android and iOS</h3>
 
         <p>
-          <strong>Under 13 and 13–15.</strong> In the upcoming update, Holovia does not
-          start advertising services or preload ads for these groups. There is no Google ad
-          consent form, Apple tracking request or separate Usage Stats prompt.
+          <strong>Under 13 and 13–15.</strong> You can play without watching a video.
+          If a video is available, you can choose to watch it for a revive or a daily mission.
+          Before you press the button, Holovia may contact the app store to check for a
+          Supporter Pack and ask Google AdMob to load a video. These requests use the internet
+          even when online gameplay is off.
+          </p>
+          <p>
+          For both groups Holovia sends Google a child-directed signal, requests limited ads
+          rated for general audiences and turns off ad personalization and Google’s
+          publisher first-party ID. It does not send Google a date of birth. There is no
+          LevelPlay mediation, Google consent form, Apple tracking request or Usage Stats
+          prompt for these groups.
+          </p>
+          <p>
+          Limited ads still involve data. Google can receive your IP address, device and app
+          information and video events to deliver the ad, detect fraud and report completion.
+          If programmatic limited ads are enabled, Google may also use cookies or local storage
+          to detect invalid traffic. See <a href="https://support.google.com/admob/answer/10105530?hl=en" target="_blank" rel="noopener noreferrer">Google’s explanation of limited ads</a>.
           </p>
           <p>
           <strong>16–17.</strong> Once the checks above pass, Holovia may preload a Google
@@ -570,7 +586,8 @@
           <p>
           Changing age groups invalidates cached ads. If the advertising service has
           already started, you may need to restart Holovia before seeing ads again.
-          You can keep playing without watching videos.
+          You can close a video when the close button appears. Google may ask you to confirm
+          that you want to stop. If you leave early, you can keep playing without the reward.
         </p>
 
         <p>
@@ -648,8 +665,10 @@
           information may be processed by Unity and the relevant app store. Online purchases
           are unavailable in offline or under-16 mode. In the upcoming update, players
           under 16 cannot open the paid shop, buy packages or start a store restore.
-          This does not remove benefits already unlocked on the device. Players can
-          still earn and spend in-game coins without paying real money.
+          Holovia can still use Unity In-App Purchasing to check whether the store account
+          owns the Supporter Pack. This check does not place an order or start a manual
+          restore. Benefits already unlocked on the device remain available.
+          Players can still earn and spend in-game coins without paying real money.
         </p>
 
         <p>
@@ -961,7 +980,9 @@
           score, enter online multiplayer or challenges, spectate or use online replays. The game
           does not create a Firebase account or start optional Firebase Analytics, Crashlytics,
           push notifications or Apple tracking requests in this mode. Solo goals can use
-          simulated players generated on your device.
+          simulated players generated on your device. If you have an internet connection,
+          the store may check whether you already own the Supporter Pack, and Google may
+          load a video before you choose to watch it. See <a href="#advertising-and-attribution">section 9</a>.
         </p>
 
         <p>
