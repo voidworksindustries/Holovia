@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Voidworks | Patch Notes</title>
-  <meta name="description" content="Holovia 1.9.0.9 patch notes: a guided first run, refined camera framing, gentler late Climb walls, and shield and revive fixes. Browse earlier updates from Voidworks.">
+  <meta name="description" content="Holovia 2.0.0.1 patch notes. Explore six biomes, ride ramps and jump pads, meet Mr. Squair, collect 48 skins and chase an S rating.">
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
   <link rel="apple-touch-icon" sizes="192x192" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
@@ -38,14 +38,487 @@
 
     <section class="stack">
 
-      <details class="article patch-details" id="v1-9-0-9" open>
+      <details class="article patch-details" id="v2-0-0-1" open>
+        <summary class="patch-summary">
+          <div class="patch-title">
+            <h2>Version 2.0.0.1</h2>
+          </div>
+          <div class="patch-actions">
+            <span class="badge">Latest</span>
+            <span class="patch-toggle-label"></span>
+          </div>
+        </summary>
+
+        <p>Holovia 2.0.0.1 takes Climb off the flat track. Launch over a ravine, drop through a tunnel and line up your next dash before you land. Explore six biomes, chase rivals on the way to your personal best and open the chests you find when you get back to Home. Stop by Mr. Squair’s shop for a new deal every day.</p>
+        <p><a href="#v2-0-0-1-explore-environments">Explore</a> &nbsp;·&nbsp; <a href="#v2-0-0-1-ramps-jump-pads-tunnels">Jumps</a> &nbsp;·&nbsp; <a href="#v2-0-0-1-chests-on-the-course">Chests</a> &nbsp;·&nbsp; <a href="#v2-0-0-1-mr-squair-s-shop">Shop</a> &nbsp;·&nbsp; <a href="#v2-0-0-1-eight-perks-for-each-skin">Perks</a> &nbsp;·&nbsp; <a href="#v2-0-0-1-run-ratings-game-over">Ratings</a> &nbsp;·&nbsp; <a href="#v2-0-0-1-daily-missions-daily-streak">Missions</a> &nbsp;·&nbsp; <a href="#v2-0-0-1-online-multiplayer">Multiplayer</a> &nbsp;·&nbsp; <a href="#v2-0-0-1-languages">Languages</a> &nbsp;·&nbsp; <a href="#v2-0-0-1-bug-fixes">Fixes</a></p>
+
+        <h3 id="v2-0-0-1-before-you-update">Before You Update</h3>
+        <ul class="list">
+          <li>Loading your Locker in this version removes <strong>30 retired skins</strong> from your Locker, along with their saved skin progress and pending level-up celebrations</li>
+          <li>The retired skins are Orange, Purple, Cyan, Blue, Green, Pink, Black, Yellow, SynthGlow, MazeGoat, Cobra, Reboot, Flimber, Emberline, Frostbite, Syntrix, Crimson, Davoon, Grass, Crysim, Trysim, Brysim, Grysim, Prysim, Vrysim, Cipe, Pulse, Holon, Holy and Inferyx</li>
+          <li>Skylords Skin and Evar have also left the shop. Older Locker entries that can no longer load their model or material are removed when the save is read</li>
+          <li>If your equipped skin is no longer available, you’ll return to the default cube</li>
+          <li>Void Gold is now displayed as Super Royale. Existing Supporter ownership is recognised</li>
+          <li>New players unlock Rush by reaching the 5×5 grid in a solo Climb run. Existing Rush scores and recent Rush runs also count towards access</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-explore-environments">Explore &amp; Environments</h3>
+        <ul class="list">
+          <li>Added Explore to the Locker. Each run starts in the Forest and picks the next environment as you go</li>
+          <li>Cross from one environment into the next on the same run</li>
+          <li>Preview a biome with the actual track, lighting and scenery before equipping it</li>
+          <li>Choose a single unlocked environment to keep it throughout a solo run. Your choice also carries over to the menu</li>
+          <li>Explore and Forest are available immediately</li>
+          <li>Complete 5 crossings through Snow Forest or Swamp in Explore to unlock the corresponding environment</li>
+          <li>Complete 10 crossings through Desert Canyon or Green Ravine to unlock each of those environments</li>
+          <li>Complete 20 crossings through Crystal Cave to unlock it as a permanent choice</li>
+          <li>Progress is tracked separately for each biome. A crossing counts when you leave that biome</li>
+          <li>Added individual progress counters, lock indicators, equipped states and environment unlock messages</li>
+          <li>Adjusted the menu camera sweep so selecting a single map keeps the landscape moving</li>
+          <li>Leaving a preview restores your equipped scenery. Previewing a map doesn’t use up the next run’s seed</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-six-biomes">Six Biomes</h3>
+        <ul class="list">
+          <li>Forest brings rolling hills, pine trees, clearings, flowers, grass, streams and ponds to both sides of the track</li>
+          <li>Snow Forest covers the canopy and ground in snow, with frozen ponds and colder light on the road</li>
+          <li>Swamp splits the landscape into small islands, reed beds and stretches of open water</li>
+          <li>Desert Canyon runs between sandstone walls, with cacti, scattered rocks and a distinct approach to the canyon</li>
+          <li>Green Ravine surrounds the road with grey cliffs, hanging ivy, plants rooted in the rock and grass along the valley floor</li>
+          <li>Crystal Cave takes the road underground, past glowing crystals, rocky shoulders and pools of light</li>
+          <li>Added dedicated cave entrances and exits, with 16 interlocking sections that can appear in different orders and orientations</li>
+          <li>Kept generated cave walls simple so the road and the next opening stay readable through the descent</li>
+          <li>Blended terrain, banks, vegetation and lighting across biome boundaries, including the approach to a cave</li>
+          <li>Extended distant trees and mountain layers around the bend in the road so the landscape runs all the way to the horizon</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-ramps-jump-pads-tunnels">Ramps, Jump Pads &amp; Tunnels</h3>
+        <ul class="list">
+          <li>Added ramps to Climb in Snow Forest, Desert Canyon and Green Ravine</li>
+          <li>Added jump pads in Desert Canyon and Green Ravine. Drop below the road, pass through the tunnel and ride the launch back up</li>
+          <li>Line up with the next opening in mid-air. The camera follows the climb, drop and landing while movement stays on the grid</li>
+          <li>Added linked jumps where one landing leads straight into the next section</li>
+          <li>Adjusted ramp height, flight time, spacing, colour cues and landing walls for different grid sizes</li>
+          <li>Added take-off, crest, wind, pad, bounce and landing feedback, with matching vibration on supported devices</li>
+          <li>Added illuminated ramp edges, pad rings, launch effects and reflections under the ride</li>
+          <li>Reserved room for take-off and landing before placing the next wall, including around grid changes and biome exits</li>
+          <li>Ramp groups and jump pads have separate placement rules. A pad can appear on a stretch without a regular ramp group</li>
+          <li>Pausing freezes the ride. Resuming, dashing and reviving keep the track, rider and camera at the same point in the jump</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-wildlife-scenery">Wildlife &amp; Scenery</h3>
+        <ul class="list">
+          <li>Look for rabbits, foxes and squirrels in Forest, and for rabbits, foxes and wolves in Snow Forest</li>
+          <li>Added frogs to the Swamp, fennec foxes to Desert Canyon, wolves and squirrels to Green Ravine and salamanders to Crystal Cave</li>
+          <li>Added resting and moving poses, animal calls, foot shadows and placement that follows the ground and shoreline</li>
+          <li>Added small flying insects among the trees and adjusted the flight paths and distance of birds over the landscape</li>
+          <li>Reworked grass, individual blades, flowers, tree shading and wind movement across near and distant scenery</li>
+          <li>Nearby animals brush grass aside as they move through it</li>
+          <li>Added shallow banks, ripples, ice detail and different water colours for lakes and marshes</li>
+          <li>Trees, grass, rocks, water and their shadows follow the same terrain shape as the road curves away</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-sky-time-of-day-reflections">Sky, Time of Day &amp; Reflections</h3>
+        <ul class="list">
+          <li>Choose Automatic, Day, Sunset or Night in Settings</li>
+          <li>Reworked the sky, clouds, horizon light, mountain mist and the change in colour from daylight to night</li>
+          <li>Added separate lighting for snow, distant trees, grass, water, canyon walls and cave interiors</li>
+          <li>Adjusted sunset foliage and the distant treeline to match nearby plants as the light changes</li>
+          <li>Reduced visible colour bands in the sky during darker transitions</li>
+          <li>Added a separate Road reflections switch alongside music, effects and vibration</li>
+          <li>Reworked the road mirror to follow the sky, walls, player, effects, ramps and curved sections of track</li>
+          <li>Refined bloom and the contrast of walls against bright and dark backgrounds</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-climb-rush-classic">Climb, Rush &amp; Classic</h3>
+        <ul class="list">
+          <li>The mode selector opens on Climb, with Classic on the left and Rush on the right</li>
+          <li>Added a lock, a clear 5×5 goal and a Home notification for Rush. Preparing a 5×5 wall in the distance no longer counts as reaching it</li>
+          <li>Reworked Rush around a steady base wall speed on a 3×3 grid. The gaps between walls tighten over the first 90 seconds</li>
+          <li>In new Rush runs, the nominal interval between walls goes from 2.10 seconds to about 1.84 seconds</li>
+          <li>Halved the average Rush power-up chance and spaced eligible rolls six walls apart. Older recordings retain their original pickup rules</li>
+          <li>Adjusted when moving openings in Rush stop near the player so they keep moving on the approach</li>
+          <li>Increased the visual travel speed of walls and moved their starting positions further away. New standard runs have 5% more nominal time between arrivals</li>
+          <li>Climb and Classic allow for the actual distance between openings, including a long hold-swipe across the grid</li>
+          <li>Tight layouts can ease the wall speed temporarily and recover gradually once there’s room to move again</li>
+          <li>Kept the spacing of queued walls intact when the course slows down or a dash starts</li>
+          <li>Separated wall speed from scenery speed so faster walls don’t make the landscape race past at the same rate</li>
+          <li>New runs use the seed to plan wall rows, grid changes, pickup positions, scenery and ride sections ahead of the player</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-controls-camera-wall-visibility">Controls, Camera &amp; Wall Visibility</h3>
+        <ul class="list">
+          <li>Reframed the centred camera for small grids, with more room above the top row and a smoother pullback as the grid grows</li>
+          <li>Animated the grid, rails, openings and their labels together when switching sizes</li>
+          <li>Added speed lines for dashes and Flow, with framing that follows the active camera</li>
+          <li>Your cube fades when it covers an opening, pickup or incoming hazard. Its outline stays visible to help you line up</li>
+          <li>The face fades with the cube and returns with the correct skin when the view clears</li>
+          <li>Added a visibility cue for opponents behind walls and adjusted the position and distance readout of their markers</li>
+          <li>Incoming shots stay fully visible until the entire projectile has passed the player</li>
+          <li>Passed walls now slow down, ripple and fade together, with a rising sound across the pieces</li>
+          <li>Added a burst of fragments that stays on the wall or shooter that ended the run</li>
+          <li>Refined tap, hold-swipe and dash timing when an opening starts moving or a pickup sits directly in front of it</li>
+          <li>Updated controller detection, focus and vibration feedback when switching input devices</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-power-ups-coins-flow">Power-Ups, Coins &amp; Flow</h3>
+        <ul class="list">
+          <li>Improved coin and power-up collection when a dash or a slow frame carries you past an item between two frames</li>
+          <li>Adjusted power-up spacing in front of walls and kept the guide line attached as the target moves or the grid resizes</li>
+          <li>The nearest pickup on a highlighted cell takes priority when the wall also has a moving target</li>
+          <li>Updated shield, magnet, multiplier and shockwave effects, their timers and the way they return after a revive</li>
+          <li>Extended the time between streak hits from 1.7 to 2 seconds</li>
+          <li>The first shot from a shooter wall adds one second to a live streak. Later shots from that same wall don’t add extra time or hits</li>
+          <li>Added a chain counter that continues past the 10-hit scoring cap, with longer sound sequences and milestone bursts</li>
+          <li>Added separate run highlights for your longest chain, time in Flow and new personal Flow records</li>
+          <li>Improved rising coin sounds and vibration during long dashes, including when several rows are collected together</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-chests-on-the-course">Chests on the Course</h3>
+        <ul class="list">
+          <li>Find blue chests and rarer crowned gold chests on eligible walls during a run</li>
+          <li>The base chest roll is half the effective power-up chance on that wall. About 1 in 51 chest rolls is gold before perks</li>
+          <li>Chest rolls are tied to the course seed and leave the normal power-up sequence intact</li>
+          <li>Chests use the same pickup area, moving target, guide line and dash collection as power-ups</li>
+          <li>A wall carrying a chest leaves out its coin pattern. Chests avoid shooter cells and occupied power-up positions</li>
+          <li>Added square, upright chests that bob and turn, with a pickup ring, coloured outline and sparkles on gold chests</li>
+          <li>Lining up with a chest lights the border and details in green while keeping the blue or gold finish visible</li>
+          <li>Added a dedicated pickup burst, sound and vibration so collecting a chest no longer looks like activating a shield</li>
+          <li>Collected chests wait for you at Home. Each reward is saved when collected and won’t change if you close the game before opening it</li>
+          <li>Multiple earned chests wait their turn, including those from missions, streaks and perks</li>
+          <li>Chests from the shop, a run or a recovered reward wait for a tap before opening</li>
+          <li>Unified the opening screen around the shop backdrop, title bar and reward panel, and removed the extra floating window</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-mr-squair-s-shop">Mr. Squair’s Shop</h3>
+        <ul class="list">
+          <li>Visit Mr. Squair’s counter for a free daily gift, rotating deals and a countdown to the next refresh</li>
+          <li>The daily gift can contain 50 coins (40%), 100 coins (30%), 250 coins (15%), a blue chest (10%), 500 coins (4%) or a gold chest (1%)</li>
+          <li>Added a Common or Uncommon offer and a featured Epic or Legendary offer drawn from skins missing from your collection</li>
+          <li>Each refresh also looks for a missing perk on your equipped skin and offers a run bonus and a discounted chest</li>
+          <li>The featured slot rolls Legendary 10% of the time and Epic otherwise, with a fallback to the other rarity when your collection needs it</li>
+          <li>Daily deals cost 500 coins for a Common, 1,500 for an Uncommon, 5,000 for an Epic and 10,000 for a Legendary. A perk costs 1,000 coins and a run bonus costs 250</li>
+          <li>The chest deal takes 20% off the regular price. A better half-price offer takes priority</li>
+          <li>Bought or claimed offers stay marked for the day, even after reopening the shop</li>
+          <li>Added a standard loot box for 500 coins and a Deluxe loot box for 2,500 coins before discounts</li>
+          <li>Each box gives one reward. Deluxe boxes favour higher rarities and leave out Common skin drops</li>
+          <li>Tap a Cuby in the 3D viewer to see it react. Legendary skins have their own effects and sound</li>
+          <li>Inspect the full collection, including skins you haven’t found yet, from the shop shelf</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-the-new-collection">The New Collection</h3>
+        <ul class="list">
+          <li>Added 48 collectible skins across five rarities, alongside the default cube and the exclusive Supporter skin</li>
+          <li>Common skins include Ruby, Cobalt, Sprout, Sunny, Tangerine, Iris, Candy, Sky, Jade, Peach, Onyx and Ghost</li>
+          <li>Uncommon skins include Ember, Mango, Rosy, Plum, Cloud, Sorbet, Lilac, Seafoam, Bolt, Forest, Aurora and Eclipse</li>
+          <li>Rare skins include Cherry, Fizz, Didi, Nitro, Viper, Tempo, Stardust, Solar, Polaris, Mochi, Bubbles and Minty</li>
+          <li>Epic skins include Plop, Dash, Flow, Volt, Boost, Pulsewave, Jelly and Puff</li>
+          <li>Legendary skins include Royale, Overdrive, Cosmo and Byte</li>
+          <li>Added individual Legendary animations, props and companions, with a separate crown treatment for Super Royale</li>
+          <li>Updated skin portraits, face placement, outlines and inspection animations across the shop, Locker, records and player cards</li>
+          <li>Replaced the old Home skin-level bar and fixed perk cards with a collection view and per-skin perk selection</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-drop-rates-duplicates-selling">Drop Rates, Duplicates &amp; Selling</h3>
+        <ul class="list">
+          <li>Open Drop rates to see your chances for coins, skins, perks and bonuses in either box</li>
+          <li>With room in every rarity and at least one perk left to unlock, a standard box gives a 30% chance of coins, 30% for a skin, 20% for a perk and 20% for a bonus</li>
+          <li>Under the same conditions, a Deluxe box gives a 4% chance of coins, 35% for a skin, 35% for a perk and 26% for a bonus</li>
+          <li>The base Legendary chance per box is 0.25% for standard and 2.5% for Deluxe</li>
+          <li>When an entire rarity is full, its share splits between coins and perk cards. If no eligible perks remain, their share also goes to coins</li>
+          <li>View each rarity and individual skin separately. The percentages reflect your current collection and are rounded for display</li>
+          <li>Each copy halves that skin’s relative weight within its rarity. A skin stops dropping once you own four copies</li>
+          <li>Perk drops are limited to missing perks for skins you own. The odds screen shows the chance per box</li>
+          <li>If the Locker can’t be read, the shop asks you to reopen it before showing personalised chances</li>
+          <li>Keep a duplicate or sell it from the reward screen. You can also review and sell spare copies later from the duplicate shelf</li>
+          <li>Duplicate values are 100, 200, 400, 1,000 and 2,500 coins from Common through Legendary</li>
+          <li>The sale confirmation checks that you still have the same number of copies and ignores an accidental second tap</li>
+          <li>Your last copy stays in the Locker. Selling a spare leaves your equipped skin and its progress in place</li>
+          <li>Reopening an interrupted purchase brings back the saved reward, with checks against charging twice or granting the same item again</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-bonus-cards-revives">Bonus Cards &amp; Revives</h3>
+        <ul class="list">
+          <li>Coin rewards range from 50 to 25,000 coins. Deluxe coin rewards start at 500</li>
+          <li>Added cards worth 1, 2, 3 or 5 free revives and cards for 50% or 75% off a paid revive</li>
+          <li>Available free revives are used before discounts. The larger discount takes priority when both are available</li>
+          <li>Added a 60-second Magnet, double pickup coins for one run and Second Chance, which breaks the first fatal wall</li>
+          <li>Run bonuses activate on an eligible solo Climb or Rush run. Previews, tutorials, replay playback and challenge recording leave them in reserve</li>
+          <li>Added a half-price card for the next paid Deluxe box and Golden Sale, which doubles the value of the next skin you sell</li>
+          <li>Added an in-run banner for the active bonus and a separate cue when Second Chance saves the run</li>
+          <li>The revive screen shows free uses, the current coin price and the next applicable discount</li>
+          <li>Added clearer choices to revive immediately, use an available reward video or play again</li>
+          <li>Free uses, discounted revives and videos share the existing limit of three revives in a run</li>
+          <li>A video that finishes loading while you’re deciding requires a fresh tap before it starts</li>
+          <li>Redesigned the purchase screen with separate No Ads and Supporter tabs, local prices and a one-time purchase label</li>
+          <li>No Ads includes one free revive per game. Supporter includes two and the exclusive Super Royale skin. Both remove forced ads</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-eight-perks-for-each-skin">Eight Perks for Each Skin</h3>
+        <ul class="list">
+          <li>Choose one perk from each tier, change your selection or unequip a perk in the Locker</li>
+          <li>Each skin keeps its own progress, unlocked cards and active selection. A matching perk card can unlock a perk immediately</li>
+          <li>The new choices replace Starting Shield, Starting Multiplier, Auto Dash, Quick Dash, Quick Swipe, Fast Speed, Free Revive and Reflect Shooter Piece</li>
+          <li><strong>Tier 1 • Lucky Charm</strong> increases the gold chest rate to 5%. Open 10 chests with the skin equipped</li>
+          <li><strong>Tier 1 • Golden Touch</strong> adds 10% to coin pickups. Collect 2,500 coins</li>
+          <li><strong>Tier 1 • Treasure Hunt</strong> increases chest appearances by 10%. Collect 3 chests in one run</li>
+          <li><strong>Tier 1 • Champion</strong> gives an extra blue chest chance of 10% for an A run and 20% for an S run. Finish 3 runs with an A or S</li>
+          <li><strong>Tier 2 • Power Bank</strong> starts a run with a random shield, magnet or coin multiplier. Collect 3 different power-ups in one run</li>
+          <li><strong>Tier 2 • Head Start</strong> begins a run with 10 seconds of Flow. Reach Flow 50 times</li>
+          <li><strong>Tier 2 • Power-Up Master</strong> doubles the duration of timed power-ups you collect. Collect 25 power-ups</li>
+          <li><strong>Tier 2 • Sharpshooter</strong> reflects one incoming shot per run. Pass 250 shooter walls</li>
+          <li>Skin gifts add the skin to your collection without changing your selected perks or granting an old skin level</li>
+          <li>Added progress bars and unlock notifications. Perks stay inactive in unranked online play, Spectate and environment previews</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-rivals-personal-bests">Rivals &amp; Personal Bests</h3>
+        <ul class="list">
+          <li>Added rival targets to eligible solo runs in Climb, Rush and Classic after the opening lessons</li>
+          <li>Follow the next rival’s name, skin and remaining points on the HUD. The counter pulses when you’re within 10 points</li>
+          <li>Your personal best joins the same ladder, with its own trophy and record animation</li>
+          <li>Pass a rival’s score to earn coins. A tie keeps the target in place, and beating your own record doesn’t pay a rival bonus</li>
+          <li>A single dash can pass several targets. Each overtake counts, even when the score jumps past more than one rival</li>
+          <li>Rival rewards scale with the target score, up to 250 coins per rival</li>
+          <li>The game picks targets around your recent level, changes the opening goal after missed attempts and rotates recent opponents</li>
+          <li>Eligible online profiles supply real leaderboard targets. Local stand-ins can fill gaps when standings are unavailable and stay out of public rankings</li>
+          <li>Your targets are set at the start of the run. Reviving or reconnecting keeps the same opponents and progress</li>
+          <li>Added a victory cue, trophy, halo and coin animation when you move past a rival</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-run-ratings-game-over">Run Ratings &amp; Game Over</h3>
+        <ul class="list">
+          <li>Added a run rating from D to S, with a trophy, colour, sound and animated tally for each grade</li>
+          <li>C begins at 50 rating points, B at 200, A at 1,000 and S at 1,500</li>
+          <li>Each rival passed or daily mission completed adds 50 rating points, up to four of these bonuses combined</li>
+          <li>Each power-up adds 5 rating points and each biome crossing adds 10</li>
+          <li>Only the rating uses these bonuses. Your actual score still determines your personal best, leaderboard entry and race result</li>
+          <li>Reviving continues the existing tally. The next results screen picks up from the previous life</li>
+          <li>Tap to skip the count-up and go straight to the result</li>
+          <li>Added highlights for close finishes, rivals passed, long chains, Flow records, golden chests and environment progress</li>
+          <li>Close finishes show the number of points needed to take the lead or beat your record</li>
+          <li>When a leaderboard comparison is shown, it uses a recent snapshot for that mode, counts scores strictly below yours and displays one decimal place</li>
+          <li>If that comparison can’t load, Game Over keeps a regular message without a percentage</li>
+          <li>Rebuilt the record celebration around your equipped 3D skin, previous best and exact improvement, with a tap to continue</li>
+          <li>Revised the layout for final score, coins, revive options, Play Again and the return to Home</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-daily-missions-daily-streak">Daily Missions &amp; Daily Streak</h3>
+        <ul class="list">
+          <li>Daily goals use your best score and up to 10 recent runs to choose targets that fit how you play</li>
+          <li>Added separate easier, personal and special mission choices, with checks for repeated tasks, Rush access and available replays</li>
+          <li>Added goals for single ramps, jump pads, using both in one run and jumping in different environments</li>
+          <li>Added goals for crossing biome boundaries, reaching a specific destination, visiting several biomes and reaching the next one without a revive</li>
+          <li>Added missions for beating rivals across runs, in one run, after a revive, after a jump and in two modes</li>
+          <li>Added goals for holding Flow, finishing several 100-point runs and beating your own replay with at least 100 points</li>
+          <li>Rebalanced pickup, dash, survival, score, wall and no-dash targets and their coin rewards</li>
+          <li>Redesigned mission cards with Play, Claim, completed and claimed states, remaining progress, rewards and time until reset</li>
+          <li>Missions can award coins or a chest. Eligible players can also finish a mission through an available optional reward video</li>
+          <li>Completed rewards left unclaimed at reset are picked up automatically. Pending chests wait for the next available opening</li>
+          <li>Claim all daily missions to advance the streak once that day. A missed day resets an unfinished streak</li>
+          <li>Added a streak bonus on coin pickups of 5% on Day 1, 10% on Day 3, 15% on Day 5, 25% on Day 7, 35% on Day 14 and 50% on Day 30</li>
+          <li>Fractional bonus coins carry across pickups and revives. Golden Touch and the daily streak each use the original pickup value</li>
+          <li>Earn a chest every seven days through Day 98. Day 14 gives a gold chest in place of the usual blue one</li>
+          <li>Finish the 100-day streak for a special chest containing 15,000 coins</li>
+          <li>Added the next reward, active bonus, secured-day state, mission completion sounds and claim feedback to the daily screen</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-first-run-tutorial">First Run &amp; Tutorial</h3>
+        <ul class="list">
+          <li>Completing the opening lessons awards a chest at Home containing double pickup coins for your next eligible run</li>
+          <li>Added a first-launch hint while Holovia gets the opening ready</li>
+          <li>Improved the transition from a real swipe to the guided dash when both actions happen close together</li>
+          <li>A dash lesson checks which wall you actually passed before marking the lesson complete</li>
+          <li>Kept the practice wall, moving hand and highlighted target aligned as the view changes</li>
+          <li>Improved the way interrupted lessons resume and kept tutorial rewards from being issued twice</li>
+          <li>The first wall, route and pickup effects can now be prepared before the run clock begins</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-race-hub-challenge-races">Race Hub &amp; Challenge Races</h3>
+        <ul class="list">
+          <li>Rebuilt the Race Hub, challenge browser, current races, replay list and race detail panels</li>
+          <li>Sort saved replays by newest, score or mode. Added a My Races view and a confirmation step for deleting a challenge</li>
+          <li>Set the mode, map, starting light and special wall preference when preparing a new course</li>
+          <li>A recorded course keeps its original choices. Its details are shown before starting the race</li>
+          <li>Turning off special walls simplifies the generated walls while preserving the route and pickup plan</li>
+          <li>Added clearer information about revives, your score, the other player and the outcome of a challenge</li>
+          <li>Added a versus introduction and countdown that keep both runs at the same starting point until the race begins</li>
+          <li>Creating a challenge checks the connection before committing the entry and reports whether it succeeded, failed or still needs confirmation</li>
+          <li>Added separate messages for a returned entry fee, an untouched balance and an upload still being checked</li>
+          <li>Interrupted challenge submissions keep their original reservation while Holovia checks whether the race was published</li>
+          <li>Improved challenge sharing, invite text, public race refreshes and recovery after returning from another screen</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-online-multiplayer">Online Multiplayer</h3>
+        <ul class="list">
+          <li>Added an open-lobby browser with a distinct empty state, a clearer setup screen and a redesigned waiting room</li>
+          <li>Lobby rows distinguish your own slot, open spots, waiting players and players who aren’t ready</li>
+          <li>Grouped public and private visibility, optional coin prize and course choices together when creating a room</li>
+          <li>Hosts can choose a map, Day, Sunset or Night and whether the course includes special walls</li>
+          <li>Players share the course seed, terrain starting point, wall timing, pickup placement and ride schedule</li>
+          <li>Added the selected skin to supported lobby and opponent portraits</li>
+          <li>Added a clearer choice to leave or stay in the waiting room</li>
+          <li>Improved reconnecting to a waiting room, clearing abandoned slots and recovering from a cancelled start</li>
+          <li>A late response from a previous lobby can no longer start a race over a newer screen</li>
+          <li>Redesigned the match introduction, victory and defeat screens, final scores and coin results</li>
+          <li>At the existing 30-minute limit, everyone now stops on the shared match clock and receives the same final result</li>
+          <li>Players still alive at the limit use their last confirmed score. Players who finished earlier keep their final score</li>
+          <li>Improved result recovery, prize delivery and refunds after a disconnect or a cancelled match</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-spectate-replays">Spectate &amp; Replays</h3>
+        <ul class="list">
+          <li>Rebuilt the Spectate HUD and made the player being watched easier to identify</li>
+          <li>Spectators now follow the host’s course positions, biome changes, lighting and wall movement more closely</li>
+          <li>Added synchronised ramp and jump pad placements, including the approach when joining a run in progress</li>
+          <li>The spectator camera follows the player up the ramp, down the tunnel and through the landing</li>
+          <li>Kept the remote player visible in the air and moved the jump geometry with the rest of the track</li>
+          <li>Stabilised the opponent marker during screen shake, camera zooms, sharp turns and changes in elevation</li>
+          <li>Updated ghost shading and transparency for the new skins, shields, curved track and effects</li>
+          <li>Recordings now carry the starting environment, route boundaries, time of day, special wall choice and jump settings when available</li>
+          <li>Added support for replaying the recorded pace, rather than recalculating it from the latest balance settings</li>
+          <li>Improved playback of revives, death effects, boosts, dash targets, pickups and moving walls when frames arrive late</li>
+          <li>The replay list waits until it’s visible and reads summary information for sorting before loading a full run</li>
+          <li>Each death updates the same run recording after a revive. An interrupted replacement keeps the last complete replay playable</li>
+          <li>Improved checks for incomplete recordings, missing files, older skin names and unsupported course data</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-leaderboards-profiles-statistics">Leaderboards, Profiles &amp; Statistics</h3>
+        <ul class="list">
+          <li>Redesigned the global leaderboard, nearby ranks, search controls, personal records and player details</li>
+          <li>Player cards show the selected skin, personal best, games played and last online information where available</li>
+          <li>Added Block, Unblock and Retry actions, with block lists associated with the active online account</li>
+          <li>Blocking a player also keeps them out of eligible rival targets. Reporting remains a separate action</li>
+          <li>Improved the public profile creation screen and the placement of its lower buttons</li>
+          <li>Added background loading for standings and rival targets at Home, with cached results and retries after a connection returns</li>
+          <li>Improved Game Center sign-in, score checks, profile linking and restoration of eligible Climb and Rush records</li>
+          <li>Separated Game Center requests from returning to the main menu so an unavailable board doesn’t hold up navigation</li>
+          <li>Reworked Statistics into an overview, progression details and multiplayer results</li>
+          <li>Added multiplayer games played, wins, losses, win rate, current and best win streaks, best and average scores and coins won</li>
+          <li>The overview breaks down time by mode and shows total score, longest Flow, deaths and revives</li>
+          <li>Progress brings together coins earned and spent, completed missions, your longest daily streak, collected skins, power-ups, dashes and shooter statistics</li>
+          <li>A recovered match result is counted only once, even when it arrives again on reconnect</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-menus-hud-settings">Menus, HUD &amp; Settings</h3>
+        <ul class="list">
+          <li>Rebuilt Home, the run HUD, Pause, More Options, Locker, shop, results and race screens with shared panels and controls</li>
+          <li>Repositioned the trophy, coin display, mission and statistics shortcuts, Settings and Share around the Home layout</li>
+          <li>Updated the in-run score ribbon, timers, pause control, Flow display, active power-ups and rival card</li>
+          <li>Added a dedicated versus layout and separate spectator controls</li>
+          <li>Revised panel spacing for narrow phones, tablets, screen cutouts, home indicators and reserved banner space</li>
+          <li>Extended the Locker backdrop to the bottom edge while keeping its controls within reach</li>
+          <li>Grouped music, sound effects, vibration and Road reflections under Toggles, with a volume slider and percentage</li>
+          <li>System now groups graphics, time of day, language and supported notification settings</li>
+          <li>Added shortcuts to Statistics, Credits, Privacy &amp; Data and Report a Bug, with version information in the footer</li>
+          <li>Reworked the graphics picker for Automatic, Performance, Balanced and Quality</li>
+          <li>Updated credits, prompt artwork, confirmation buttons, icons, screen transitions and controller selection</li>
+          <li>Returning from a prompt restores the screen and input focus that opened it, including when the game was paused</li>
+          <li>Improved the order of pending results, rewards and notices so they don’t cover each other or start gameplay behind a panel</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-languages">Languages</h3>
+        <ul class="list">
+          <li>Added Japanese, Korean, Simplified Chinese and Traditional Chinese, bringing Holovia to 12 languages</li>
+          <li>Added language-specific fonts, flags and matching character shapes for Simplified and Traditional Chinese</li>
+          <li>Reworked initial language selection, device-language matching and switching languages while menus are already loaded</li>
+          <li>Updated the shop, drop rates, skins, perks, mission cards, online profiles, race results, records and startup messages across the supported languages</li>
+          <li>Revised English, Dutch, French, German, Italian, Polish, Portuguese and Spanish wording, button labels and notifications</li>
+          <li>Improved font fallback, text fitting and number formatting for long translations and different writing systems</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-music-sound-vibration">Music, Sound &amp; Vibration</h3>
+        <ul class="list">
+          <li>Added day and night themes for Forest, Snow Forest, Swamp, Desert Canyon and Green Ravine, plus a dedicated Crystal Cave track</li>
+          <li>Forest features Fireflies and Nightfall, Snow Forest features Snowglobe and Aurora, and Swamp features Lily Pads and Will O’ the Wisp</li>
+          <li>Desert Canyon features Sunstone and Embers, Green Ravine features Updraft and Starlit Ridge, and Crystal Cave features Underhill</li>
+          <li>Updated the menu music with Evenfall and extended the track fade from 2 to 3.75 seconds</li>
+          <li>Added separate ambience for daylight, night and the cave, with wildlife calls placed along the course</li>
+          <li>Music follows the biome beneath you, with transitions timed to the tracks as you cross the boundary</li>
+          <li>Added sounds for streak milestones, passing rivals, rolling scores, each run grade, record celebrations, mission rewards and purchases</li>
+          <li>Added dedicated feedback for chest pickups, ramp dashes and jump pads on supported phones and controllers</li>
+          <li>Improved vibration scheduling on Android and iPhone and stopped delayed effects when vibration is switched off</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-startup-saves-online-access">Startup, Saves &amp; Online Access</h3>
+        <ul class="list">
+          <li>Added separate startup screens for low storage, a failed storage check, a failed write, a timeout, unavailable services and a failed version check</li>
+          <li>Holovia checks for 100 MB of free space and verifies that it can save before continuing</li>
+          <li>An update notice requires a verified version mismatch. Failed checks now offer the relevant retry or recovery path</li>
+          <li>Kept the game version separate from the iOS marketing version and build number</li>
+          <li>Improved the transition between loading, language selection, privacy choices and the main menu</li>
+          <li>Reduced waiting for optional services during startup and added a way back when optional graphics preparation takes too long</li>
+          <li>Reconnects now refresh eligible profiles, standings, notification settings and online access without repeating the entire setup</li>
+          <li>Improved Android save recovery after an app identity change, including settings, coins, statistics and skin progress</li>
+          <li>Improved recovery of pending box rewards, perk cards, duplicate sales, daily gifts, challenge payments and saved race results</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-age-privacy-purchases">Age, Privacy &amp; Purchases</h3>
+        <ul class="list">
+          <li>Replaced the two age choices with a slider for Under 13, 13–15, 16–17 and 18 or older</li>
+          <li>Features that require age 16 or above now explain the age requirement in a translated pop-up</li>
+          <li>A connection problem has its own message, so players can tell it apart from an age restriction</li>
+          <li>Changing age group reapplies access, advertising and privacy choices and refreshes the relevant menus</li>
+          <li>The coin shop works separately from real-money purchases. Paid store access requires an eligible age group and connection</li>
+          <li>Separated optional reward videos for younger age groups from adult ads and tracking requests on supported mobile devices</li>
+          <li>Updated checks for purchases and ad-free ownership before offering ads. Reward videos remain optional where available</li>
+          <li>Updated banner placement, video loading, match transitions and recovery when an ad is unavailable</li>
+          <li>Revised choices for optional gameplay statistics, limited usage totals, crash reports, advertising and notifications</li>
+          <li>Improved guest data handling, consent changes and cancellation of pending notification work when permission changes</li>
+          <li>Improved ZIP export and account deletion for eligible players, including verified reinstalls and profiles with incomplete setup</li>
+          <li>Account data requests remain available to authenticated eligible players with restricted online gameplay access</li>
+          <li>Updated notifications for race results, leaderboard changes, expiring streaks, daily missions and returning to Holovia</li>
+          <li>Deleting an account stops a new guest identity from being created automatically in the same session</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-performance-loading">Performance &amp; Loading</h3>
+        <ul class="list">
+          <li>Rebuilt terrain around 50-metre sections prepared ahead of the player in solo runs, lobbies, replays and Spectate</li>
+          <li>Combined ground, tree, foliage, stone and shadow data into reusable sections with shared textures</li>
+          <li>Spread terrain preparation and uploads across frames and recycled space behind the camera</li>
+          <li>Reduced repeated work on completed scenery, keeping time-of-day lighting and animated water separate from ground construction</li>
+          <li>Simplified flat ground geometry and improved the handling of nearby grass, distant blades, tree shadows and shoreline detail</li>
+          <li>Reused prepared Green Ravine walls and cave sections, with shared surface detail and separate entrance preparation</li>
+          <li>Prepared the next environment before a crossing and moved progress saves away from the transition frame</li>
+          <li>Preloaded opening walls, chest models, pickup effects, skin materials, common characters and mobile shader variants before first use</li>
+          <li>Combined wall pieces for rendering, reused wall and highlight objects and spread preparation of upcoming rows over several frames</li>
+          <li>Reduced repeated checks for off-screen scenery, wildlife, player visibility, pickups and unchanged UI</li>
+          <li>Updated sky rendering, road reflections and post-processing, including a shorter path when colour grading is neutral</li>
+          <li>Reduced work for HUD outlines, text, menu illustrations, replay browsing, race lists and leaderboard refreshes</li>
+          <li>Updated mobile frame pacing to target 60 fps and request compatible display modes on supported Android devices</li>
+          <li>Updated Android texture imports and shader selection, iOS Metal preparation, app packaging and native startup handling</li>
+        </ul>
+
+        <h3 id="v2-0-0-1-bug-fixes">Bug Fixes</h3>
+        <ul class="list">
+          <li>Improved iPhone terrain rendering to address missing ground beneath visible grass</li>
+          <li>Corrected mismatched terrain edges, floating vegetation and gaps where a new section met the previous one</li>
+          <li>Corrected one-sided gaps in Forest and adjusted distant trees to follow the road curve without disappearing and returning</li>
+          <li>Corrected grass and foliage colours after lighting changes and reduced visible rock pop-in in Green Ravine</li>
+          <li>Fixed Swamp ground detail continuing to scroll after entering from another biome</li>
+          <li>Corrected the tunnel surface near the Crystal Cave entrance and overlapping wall textures around jump sections</li>
+          <li>Adjusted the rail contact glow to reduce bright blue bloom near water</li>
+          <li>Corrected missing or misplaced road reflections on iOS and around changes in elevation</li>
+          <li>Fixed cases where a chest could sit too close to its wall, face upside down or display the wrong pickup message</li>
+          <li>Fixed stale pickup lines, missed coin contacts and mismatches between moving wall colliders and their countdowns at low frame rates</li>
+          <li>Fixed wall pieces moving twice after reuse and pieces drifting apart when a pass or death interrupted a movement</li>
+          <li>Fixed shots fading while still dangerous and dark or hidden player materials making ghosts nearly invisible</li>
+          <li>Fixed floating ramps, missing pads and disappearing airborne opponents when joining Spectate late</li>
+          <li>Rebound the in-game leaderboard portrait to the selected skin so the face can appear after Game Over</li>
+          <li>Fixed the pause state, timers and controls being restored in the wrong order after closing another screen</li>
+          <li>Fixed delayed race callbacks reopening screens or leaving a cancelled start in control of the menu</li>
+          <li>Fixed cases where the global leaderboard failed to open and a failed comparison left misleading Game Over text</li>
+          <li>Updated shop labels and font switching to address missing text when changing languages, including both Chinese options</li>
+          <li>Improved recovery from stalled loading screens and refreshed online profile access after reconnecting</li>
+        </ul>
+      </details>
+
+      <details class="article patch-details" id="v1-9-0-9">
         <summary class="patch-summary">
           <div class="patch-title">
             <h2>Version 1.9.0.9</h2>
           </div>
 
           <div class="patch-actions">
-            <span class="badge">Latest</span>
             <span class="patch-toggle-label"></span>
           </div>
         </summary>
